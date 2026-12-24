@@ -67,5 +67,15 @@
       "dir": "ltr",
       "ogLocale": "ja_JP"
     }
+  ],
+  "sitemapSubdomains": [
+    {
+      "loc": "https://pc.soulmdo.com/",
+      "priority": "0.7"
+    },
+    {
+      "loc": "https://m.soulmdo.com/",
+      "priority": "0.7"
+    }
   ]
 }

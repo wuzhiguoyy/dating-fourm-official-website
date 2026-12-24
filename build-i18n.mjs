@@ -114,6 +114,18 @@ function validateConfig() {
   if (!config.assetVersion || !/^[A-Za-z0-9._-]+$/.test(config.assetVersion)) fail('assetVersion must contain only letters, digits, dots, underscores or hyphens');
   const defaultLocale = config.locales.find((locale) => locale.code === config.defaultLocale);
   if (defaultLocale.path !== '/') fail('The default locale must use "/"');
+  if (!Array.isArray(config.sitemapSubdomains)) fail('sitemapSubdomains must be an array');
+  const subdomainHosts = new Set();
+  for (const entry of config.sitemapSubdomains) {
+    let entryUrl;
+    try { entryUrl = new URL(entry.loc); } catch (_) { fail(`Invalid sitemap subdomain URL: ${entry.loc}`); }
+    if (entryUrl.protocol !== 'https:' || entryUrl.pathname !== '/' || entryUrl.search || entryUrl.hash || !entryUrl.hostname.endsWith('.soulmdo.com')) {
+      fail(`Sitemap subdomain must be an HTTPS root URL under soulmdo.com: ${entry.loc}`);
+    }
+    if (subdomainHosts.has(entryUrl.hostname)) fail(`Duplicate sitemap subdomain: ${entry.loc}`);
+    if (!/^0\.\d+$/.test(entry.priority)) fail(`Invalid sitemap subdomain priority: ${entry.priority}`);
+    subdomainHosts.add(entryUrl.hostname);
+  }
 }
 
 validateConfig();
@@ -351,6 +363,14 @@ function buildSitemap() {
     lines.push(`    <priority>${entry.priority}</priority>`);
     lines.push(`    <xhtml:link rel="alternate" hreflang="en" href="${escapeXml(entry.loc)}" />`);
     lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(entry.loc)}" />`);
+    lines.push('  </url>');
+  }
+  for (const entry of config.sitemapSubdomains) {
+    lines.push('  <url>');
+    lines.push(`    <loc>${escapeXml(entry.loc)}</loc>`);
+    lines.push(`    <lastmod>${escapeXml(config.lastmod)}</lastmod>`);
+    lines.push('    <changefreq>weekly</changefreq>');
+    lines.push(`    <priority>${escapeXml(entry.priority)}</priority>`);
     lines.push('  </url>');
   }
   lines.push('</urlset>');

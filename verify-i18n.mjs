@@ -271,7 +271,7 @@ if (fs.existsSync(legacyFile)) {
 
 const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
 const urlBlocks = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((match) => match[1]);
-check(urlBlocks.length === config.locales.length + 1 + servicePageData.pages.length, `sitemap: expected ${config.locales.length + 1 + servicePageData.pages.length} URL entries`);
+check(urlBlocks.length === config.locales.length + 1 + servicePageData.pages.length + config.sitemapSubdomains.length, `sitemap: expected ${config.locales.length + 1 + servicePageData.pages.length + config.sitemapSubdomains.length} URL entries`);
 for (const locale of config.locales) {
   const loc = new URL(locale.path.replace(/^\//, ''), config.siteUrl).href;
   const block = urlBlocks.find((entry) => entry.includes(`<loc>${loc}</loc>`));
@@ -292,6 +292,14 @@ for (const loc of [hubUrl, ...servicePageData.pages.map((page) => new URL(`servi
   check(block.includes(`<xhtml:link rel="alternate" hreflang="en" href="${loc}" />`), `sitemap: ${loc} missing English alternate`);
   check(block.includes(`<xhtml:link rel="alternate" hreflang="x-default" href="${loc}" />`), `sitemap: ${loc} missing x-default`);
 }
+for (const entry of config.sitemapSubdomains) {
+  const block = urlBlocks.find((item) => item.includes(`<loc>${entry.loc}</loc>`));
+  check(Boolean(block), `sitemap: missing subdomain ${entry.loc}`);
+  if (!block) continue;
+  check(block.includes(`<lastmod>${config.lastmod}</lastmod>`), `sitemap: ${entry.loc} lastmod is wrong`);
+  check(block.includes(`<priority>${entry.priority}</priority>`), `sitemap: ${entry.loc} priority is wrong`);
+}
+check(urlBlocks.every((block) => !/https:\/\/cf(?:-pc|-h5)?\.soulmdo\.com\//.test(block)), 'sitemap: noindex cf hosts must not be included');
 
 if (errors.length) {
   console.error(`i18n verification failed with ${errors.length} error(s):`);
