@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "soulmdo | Interest-Based Dating & Friendship App",
+    "description": "Meet people on your wavelength. soulmdo is a global interest-based dating and friendship app with email sign-up, moments, private chat and one-to-one voice calls. Custom social, IM, business and global trade software development — WeChat wxgsdc.",
+    "keywords": "soulmdo,interest-based dating app,dating app,friendship app,make friends online,global dating app,online dating community,social networking app,meet people online,shared interests,voice chat app,text chat,photo sharing,moments,email sign up,open-source dating app,custom dating app development,social app development,instant messaging app development,business communication software,global trade communication software,WeChat wxgsdc",
+    "ogDescription": "Meet people on your wavelength. A global interest-based dating and friendship app with email sign-up, moments, private chat and one-to-one voice calls.",
+    "shareImageAlt": "soulmdo — interest-based dating and friendship app. Hear your frequency, draw closer.",
+    "twitterTitle": "soulmdo | Interest-Based Dating & Friendship App",
+    "twitterDescription": "Meet someone on your wavelength. Dating and friendship built around shared interests — moments, private chat and voice calls on soulmdo."
+  },
+  "a11y": {
+    "skipToMain": "Skip to main content",
+    "brandHome": "soulmdo.com home",
+    "primaryNav": "Main navigation",
+    "principles": "soulmdo.com’s three principles",
+    "finalCta": "Get started with soulmdo.com",
+    "backToTop": "Back to home",
+    "close": "Close",
+    "language": "Choose language"
+  },
+  "brand": {
+    "sub": "GLOBAL FRIENDSHIP"
+  },
+  "nav": {
+    "meet": "How you meet",
+    "quiet": "Quiet boundaries",
+    "start": "Get started",
+    "app": "App",
+    "faq": "FAQ",
+    "enter": "Open soulmdo.com",
+    "services": "Build with us"
+  },
+  "hero": {
+    "kicker": "GLOBAL DATING & FRIENDSHIP · SOULMDO.COM",
+    "titleLine1": "Find someone",
+    "titleLine2": "on your wavelength.",
+    "lede": "soulmdo.com is a global interest-based dating and friendship app. Start with something you both love, discover people on your wavelength, then chat by text, photos or emoji — or meet one-to-one by voice when you’re ready.",
+    "start": "Start chatting",
+    "scan": "Scan with phone",
+    "download": "Download app",
+    "hint": "Go straight to the desktop site on PC · Scan on your phone for the mobile site · Download the Android app",
+    "imageAlt": "soulmdo.com Discover hub screenshot: Today’s wavelength, Wavelength Radar and curated topics",
+    "noteATitle": "Happening now",
+    "noteAText": "Someone on your wavelength is online",
+    "noteBTitle": "Today’s wavelength",
+    "noteBText": "It starts with a shared like"
+  },
+  "promises": [
+    {
+      "title": "It starts with a shared like",
+      "text": "Wavelength Radar · Curated topics · Multiple languages"
+    },
+    {
+      "title": "Chats stay in your browser",
+      "text": "No cloud chat history"
+    },
+    {
+      "title": "A voice is just a moment",
+      "text": "No recordings · Nothing saved · No call logs"
+    }
+  ],
+  "app": {
+    "kicker": "SOULMDO APP",
+    "titleLine1": "Your wavelength,",
+    "titleLine2": "in your pocket.",
+    "lede": "The Android soulmdo app installs from an APK. We’ll check your device before you download and show the right installation steps.",
+    "detecting": "Checking your device…",
+    "download": "Download Android app",
+    "openMobile": "Open mobile site",
+    "noteAndroid": ": Tap download to get the APK. When it finishes, follow the system prompt to allow installation from your browser, then tap “Install”.",
+    "noteIos": ": iOS can’t install APKs. Use the mobile site in the meantime; when the App Store version is available, its link will appear on this page.",
+    "wordKicker": "VOICE-FIRST SOCIAL",
+    "wordMark": "ANDROID · APK"
+  },
+  "meet": {
+    "kicker": "HOW IT FEELS",
+    "titleLine1": "First, you meet.",
+    "titleLine2": "Then, you open up.",
+    "lede": "On soulmdo.com, dating and making friends starts with what you genuinely enjoy. Follow an interest in, see why you might share a wavelength, and say your first words when you’re ready.",
+    "features": [
+      {
+        "eyebrow": "DISCOVER",
+        "titleLine1": "No hurry to find a partner.",
+        "titleLine2": "Find your wavelength first.",
+        "text": "Wavelength Radar, Online now and Curated topics give you something to talk about before you choose who to talk to. Tap a tag and meet people who love the same things.",
+        "imageAlt": "soulmdo.com Discover hub: find people on your wavelength through shared interests"
+      },
+      {
+        "eyebrow": "CHAT",
+        "titleLine1": "One little line,",
+        "titleLine2": "and the conversation flows.",
+        "text": "The soulmdo.com assistant offers a light icebreaker, or you can use a quick reply. Text, emoji and photos all live here—nothing is sent on your behalf.",
+        "imageAlt": "soulmdo.com one-on-one chat interface"
+      },
+      {
+        "eyebrow": "VOICE",
+        "titleLine1": "Hear a voice.",
+        "titleLine2": "Closer than you’d think.",
+        "text": "When you’re ready, start a one-on-one voice call. The timer starts only after you connect; mute or hang up whenever you choose.",
+        "imageAlt": "soulmdo.com one-on-one voice call interface"
+      },
+      {
+        "eyebrow": "MOMENTS",
+        "titleLine1": "Keep today,",
+        "titleLine2": "on the island.",
+        "text": "A photo, a mood, a place you want to go. Your Moments are another way of introducing yourself.",
+        "imageAlt": "soulmdo.com Moments feed for interest-based friends"
+      }
+    ]
+  },
+  "quiet": {
+    "kicker": "A QUIET PLACE",
+    "titleLine1": "Leave the noise outside.",
+    "titleLine2": "Keep the space for you two.",
+    "lede": "Getting to know someone doesn’t mean giving all of yourself away. soulmdo.com writes boundaries into the product and the code: collect a little less, leave a little more quiet.",
+    "points": [
+      {
+        "title": "You can start with just an email",
+        "text": "No phone number or real-name profile needed. Find kindred people around the world and ease closer in the language you love."
+      },
+      {
+        "title": "Chats live in this browser only",
+        "text": "Chat history is stored in your current browser. It doesn’t expire automatically, and there’s no cross-browser history. Switch browsers and it won’t follow you; return to the original browser and it’s still there."
+      },
+      {
+        "title": "A call exists only in the moment",
+        "text": "One-on-one voice is never recorded, saved or turned into call logs. Declined, timed out or hung up—when it ends, it’s over."
+      },
+      {
+        "title": "If it isn’t right, leave gently",
+        "text": "After a block, you won’t see each other anymore, and neither of you can message or start a voice call. A report can include recent chat history from the current browser as evidence."
+      }
+    ],
+    "posterLine1": "Listen first,",
+    "posterLine2": "then get acquainted.",
+    "posterTag": "AUDIO FIRST"
+  },
+  "start": {
+    "kicker": "FIND YOUR FREQUENCY",
+    "title": "It starts with a hello.",
+    "steps": [
+      {
+        "title": "Enter your email",
+        "text": "Enter your email, verify it, set a password. No phone number, and no mandatory introduction to fill in."
+      },
+      {
+        "title": "Tell us what you love",
+        "text": "Pick 2–5 interest tags and add a short bio. Let people on your wavelength find you."
+      },
+      {
+        "title": "See who shares your wavelength",
+        "text": "Browse the Discover hub, filter by interest or other criteria, and visit the profiles that make you want to say hello."
+      },
+      {
+        "title": "Start chatting",
+        "text": "Send text, emoji or photos, or invite someone to a call. No pressure to reply right away—go at your own pace."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "QUESTIONS · FAQ",
+    "titleLine1": "First, get to know us.",
+    "titleLine2": "Then come a little closer.",
+    "lede": "Everything you might want to know about soulmdo.com: how friendship works here, email sign-up, chat history and voice calls.",
+    "items": [
+      {
+        "q": "What is soulmdo.com?",
+        "a": "soulmdo.com is a global interest-based dating and friendship community. Start from a common interest or a curated topic, discover people on your wavelength, send text, emoji and photos — and when you’re both willing, start a one-on-one voice call."
+      },
+      {
+        "q": "Do I need a phone number to sign up?",
+        "a": "No. soulmdo.com uses email only—no phone number required. Verify your email, set a password, and choose 2–5 interest tags to start meeting people on your wavelength."
+      },
+      {
+        "q": "Where is my chat history stored?",
+        "a": "Chat history is stored in your current browser’s local storage, IndexedDB. There is no cloud chat history synced across browsers. If you switch browsers, you won’t see old chats; return to the original browser without clearing its site data and your history will still be there."
+      },
+      {
+        "q": "Are voice calls recorded or saved?",
+        "a": "No. Voice calls on soulmdo.com are live, one-on-one calls. They are not recorded, saved or transcribed, and no call logs or missed-call notifications are created."
+      },
+      {
+        "q": "How do I sign up for soulmdo.com?",
+        "a": "Sign up on the soulmdo.com website with your email and verify it. Set a password, choose 2–5 interest tags, and you can start browsing and chatting. soulmdo.com does not require a phone number."
+      },
+      {
+        "q": "How do I get to the desktop and mobile versions?",
+        "a": "Click Start chatting on the soulmdo.com website: on a computer you go straight to the desktop site; on a phone a QR dialog opens, where you can scan the code or open the mobile web version directly."
+      },
+      {
+        "q": "Can you build a custom dating app, IM platform or global trade communication software?",
+        "a": "Yes. We build custom social and dating apps, instant messaging platforms, business communication tools and global trade communication software for App, H5, Mini Program, PC and backend. We can take a product from prototype to launch. Add WeChat wxgsdc with your requirements."
+      }
+    ]
+  },
+  "finalCta": {
+    "kicker": "Your wavelength is waiting",
+    "title": "Who would you like to talk to tonight?",
+    "text": "On a computer, go straight to the desktop site; on your phone, scan the QR code to open the mobile site."
+  },
+  "footer": {
+    "tagline": "Get to know kindred people, slowly, through words and voice.",
+    "privacy": "Privacy & boundaries",
+    "backToTop": "Back to top ↑"
+  },
+  "qr": {
+    "kicker": "JOIN soulmdo.com",
+    "title": "Open soulmdo.com on your phone.",
+    "desc": "Scan the QR code—or press and hold to recognize it—to continue this connection on your phone.",
+    "imageAlt": "soulmdo.com mobile web QR code",
+    "open": "Open the mobile site directly",
+    "note": "If you’re already on a phone, you can also tap the button above to go straight to the mobile site."
+  },
+  "appDialog": {
+    "kicker": "SOULMDO APP",
+    "title": "Download the soulmdo app",
+    "dismiss": "Got it"
+  },
+  "schema": {
+    "organizationDescription": "soulmdo.com is a global interest-based dating and friendship community with moments, private chat and one-to-one voice calls. It also provides custom development for social and dating apps, instant messaging, business communication and global trade communication software."
+  },
+  "manifest": {
+    "description": "soulmdo is a global interest-based dating and friendship app. Meet people on your wavelength through shared interests, moments, private chat and voice calls."
+  },
+  "runtime": {
+    "detect": {
+      "wechat": "Detected: in-app WeChat browser · Open in your browser to download the APK",
+      "ios": "Detected: iPhone / iPad · iOS can’t install APKs directly",
+      "android": "Detected: Android phone · APK available",
+      "androidModel": "Detected: Android phone · {model} · APK available",
+      "harmony": "Detected: HarmonyOS device · Android APK may be available if compatible",
+      "mobile": "Detected: mobile device · Use the mobile site",
+      "desktop": "Detected: desktop browser · Open this page on an Android phone to download"
+    },
+    "labels": {
+      "downloadReady": "Download Android APK",
+      "downloadPending": "See app download options",
+      "downloadStarted": "Android APK download started · When it’s done, open your notifications or downloads to continue installing",
+      "androidPhone": "Android phone",
+      "harmonyDevice": "HarmonyOS device",
+      "openMobile": "Open mobile site",
+      "dismiss": "Got it"
+    },
+    "dialogs": {
+      "wechat": {
+        "title": "Open in your browser",
+        "text": "WeChat’s in-app browser blocks APK downloads. Tap “…” in the top-right corner → “Open in Browser”, then come back and tap download again. You can also open the soulmdo mobile site first.",
+        "action": "Open mobile site"
+      },
+      "iosAppStore": {
+        "title": "Go to the App Store",
+        "text": "We detected an iPhone / iPad. Install the soulmdo app from the App Store.",
+        "action": "Go to the App Store"
+      },
+      "iosNoApk": {
+        "title": "iPhone / iPad can’t install APKs",
+        "text": "We detected an iOS device. iOS doesn’t allow Android APK installation, so please use the soulmdo mobile site for now. Once the App Store version is available, its link will appear here.",
+        "action": "Open mobile site"
+      },
+      "androidPending": {
+        "title": "Android APK coming soon",
+        "text": "Detected: {device}. The package is being built and uploaded. Refresh this page in a bit and tap download again.",
+        "action": "Open mobile site"
+      },
+      "mobileUnsupported": {
+        "title": "Use an Android phone to download",
+        "text": "This device’s system can’t install Android APKs directly. You can use the soulmdo mobile site in the meantime.",
+        "action": "Open mobile site"
+      },
+      "desktop": {
+        "title": "Open this page on an Android phone",
+        "text": "You’re on a desktop browser. Visit soulmdo.com on an Android phone to download the APK—or open the mobile site now.",
+        "action": "Open mobile site"
+      }
+    }
+  },
+  "services": {
+    "kicker": "BUILD TOGETHER · SOFTWARE & COMMUNICATION SOLUTIONS",
+    "titleLine1": "From social to communication,",
+    "titleLine2": "we can build it together.",
+    "lede": "soulmdo.com is a live multi-platform product. We also design and develop custom social and dating apps, instant messaging platforms, business communication tools and global trade communication software — from prototype and frontend/backend to deployment.",
+    "items": [
+      {
+        "tag": "SOCIAL / DATING",
+        "title": "Custom social & dating app development",
+        "text": "Interest discovery, moments feed, private chat, voice calls, memberships and content safety."
+      },
+      {
+        "tag": "IM",
+        "title": "Instant messaging app development",
+        "text": "Direct and group chat, images and files, message status, offline notifications and multi-device sync."
+      },
+      {
+        "tag": "BUSINESS",
+        "title": "Business communication software development",
+        "text": "Customer conversations, inquiry follow-up, team collaboration, permissions and business notifications."
+      },
+      {
+        "tag": "GLOBAL TRADE",
+        "title": "Global trade communication software",
+        "text": "Multilingual, multi-time-zone conversations between buyers, sellers and suppliers for trade workflows."
+      }
+    ],
+    "note": "Social · dating · IM · business communication · global trade communication — custom-built.",
+    "wechatLabel": "WeChat",
+    "wechatId": "wxgsdc",
+    "linkLabel": "Add WeChat wxgsdc"
+  }
+}

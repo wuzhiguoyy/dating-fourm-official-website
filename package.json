@@ -1,0 +1,37 @@
+{
+  "name": "soulmdo-official-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "soulmdo.com official website — open-source, seven-language static site for an interest-based dating and friendship app, plus custom social, IM, business and global trade communication software.",
+  "license": "MIT",
+  "homepage": "https://soulmdo.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wuzhiguoyy/dating-fourm-official-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wuzhiguoyy/dating-fourm-official-website/issues"
+  },
+  "author": "soulmdo.com",
+  "keywords": [
+    "soulmdo",
+    "dating-app",
+    "dating-website",
+    "friendship-app",
+    "interest-based-dating",
+    "social-network",
+    "official-website",
+    "multilingual-website",
+    "instant-messaging",
+    "business-communication",
+    "global-trade",
+    "static-site",
+    "nodejs"
+  ],
+  "scripts": {
+    "start": "node server.mjs",
+    "build:i18n": "node build-i18n.mjs",
+    "check:i18n": "node build-i18n.mjs --check && node verify-i18n.mjs",
+    "verify:i18n": "node verify-i18n.mjs"
+  }
+}

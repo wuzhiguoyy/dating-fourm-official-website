@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="{{htmlLang}}" dir="{{dir}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173d35">
+  <meta name="description" content="{{meta.description}}">
+  <meta name="keywords" content="{{meta.keywords}}">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="application-name" content="soulmdo.com">
+  <meta name="author" content="soulmdo.com">
+  <title>{{meta.title}}</title>
+  <link rel="canonical" href="{{pageUrl}}">
+{{hreflangLinks}}
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="msapplication-TileColor" content="#173d35">
+  <meta name="msapplication-TileImage" content="/icon-192.png">
+  <link rel="manifest" href="{{manifestHref}}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="{{ogLocale}}">
+{{ogLocaleAlternates}}
+  <meta property="og:site_name" content="soulmdo.com">
+  <meta property="og:title" content="{{meta.title}}">
+  <meta property="og:description" content="{{meta.ogDescription}}">
+  <meta property="og:url" content="{{pageUrl}}">
+  <meta property="og:image" content="{{shareImageUrl}}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{meta.shareImageAlt}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{meta.twitterTitle}}">
+  <meta name="twitter:description" content="{{meta.twitterDescription}}">
+  <meta name="twitter:image" content="{{shareImageUrl}}">
+  <meta name="twitter:image:alt" content="{{meta.shareImageAlt}}">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css?v={{assetVersion}}">
+  <script src="/site-config.js?v={{assetVersion}}"></script>
+  <script id="siteI18n" type="application/json">{{runtimeJson}}</script>
+  <script defer src="/main.js?v={{assetVersion}}"></script>
+{{jsonLd}}
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">{{a11y.skipToMain}}</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="{{a11y.brandHome}}">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="brand-name">soulmdo.com<small>{{brand.sub}}</small></span>
+    </a>
+    <nav class="site-nav" aria-label="{{a11y.primaryNav}}">
+      <a href="#meet">{{nav.meet}}</a>
+      <a href="#quiet">{{nav.quiet}}</a>
+      <a href="#start">{{nav.start}}</a>
+      <a href="#services">{{nav.services}}</a>
+      <a href="#app">{{nav.app}}</a>
+      <a href="#faq">{{nav.faq}}</a>
+      {{languagePicker}}
+    </nav>
+    <div class="header-tools">
+      <button class="nav-enter" type="button" data-entry>{{nav.enter}} <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span></span>{{hero.kicker}}</p>
+        <h1 id="hero-title">{{hero.titleLine1}}<br><em>{{hero.titleLine2}}</em></h1>
+        <p class="lede">{{hero.lede}}</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" data-entry>{{hero.start}} <span aria-hidden="true">↗</span></button>
+          <button class="btn btn-text" type="button" data-qr><span class="qr-mini" aria-hidden="true">▦</span> {{hero.scan}}</button>
+          <button class="btn btn-text" type="button" data-app-download><span aria-hidden="true">↓</span> {{hero.download}}</button>
+        </div>
+        <p class="hero-hint"><span class="hint-dot"></span>{{hero.hint}}</p>
+      </div>
+      <div class="hero-stage">
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+        <span class="seed seed-a" aria-hidden="true"></span><span class="seed seed-b" aria-hidden="true"></span>
+        <figure class="phone phone-main"><img src="/screens/discover.png" alt="{{hero.imageAlt}}" width="860" height="1864" fetchpriority="high" decoding="async"></figure>
+        <div class="float-note note-a" aria-hidden="true"><span class="mini-icon">◉</span><span><small>{{hero.noteATitle}}</small>{{hero.noteAText}}</span></div>
+        <div class="float-note note-b" aria-hidden="true"><span class="mini-icon">✦</span><span><small>{{hero.noteBTitle}}</small>{{hero.noteBText}}</span></div>
+        <div class="float-avatar avatar-a" aria-hidden="true">◉</div>
+        <div class="float-avatar avatar-b" aria-hidden="true">✦</div>
+      </div>
+    </section>
+
+    <section class="promise-strip" aria-label="{{a11y.principles}}">
+      <div><span class="promise-num">01</span><span><b>{{promises.0.title}}</b><small>{{promises.0.text}}</small></span></div>
+      <div><span class="promise-num">02</span><span><b>{{promises.1.title}}</b><small>{{promises.1.text}}</small></span></div>
+      <div><span class="promise-num">03</span><span><b>{{promises.2.title}}</b><small>{{promises.2.text}}</small></span></div>
+    </section>
+
+    <section class="section app-download" id="app" aria-labelledby="app-title">
+      <div class="app-download-copy">
+        <p class="kicker"><span></span>{{app.kicker}}</p>
+        <h2 id="app-title">{{app.titleLine1}}<br>{{app.titleLine2}}</h2>
+        <p class="app-lede">{{app.lede}}</p>
+        <p class="app-device" id="appDeviceNote" aria-live="polite">{{app.detecting}}</p>
+        <div class="app-actions">
+          <button class="btn btn-primary" type="button" data-app-download><span aria-hidden="true">↓</span> <span data-app-download-label>{{app.download}}</span></button>
+          <button class="btn btn-text" type="button" data-open-h5>{{app.openMobile}}</button>
+        </div>
+        <ul class="app-notes">
+          <li><b>Android</b>{{app.noteAndroid}}</li>
+          <li><b>iPhone / iPad</b>{{app.noteIos}}</li>
+        </ul>
+      </div>
+      <div class="app-word-card" aria-hidden="true">
+        <span class="app-word-kicker">{{app.wordKicker}}</span>
+        <span class="app-word-mark">{{app.wordMark}}</span>
+        <strong>soulmdo</strong>
+        <p>{{hero.titleLine1}}<br>{{hero.titleLine2}}</p>
+      </div>
+    </section>
+
+    <section class="section meet" id="meet" aria-labelledby="meet-title">
+      <div class="section-head">
+        <div><p class="kicker"><span></span>{{meet.kicker}}</p><h2 id="meet-title">{{meet.titleLine1}}<br>{{meet.titleLine2}}</h2></div>
+        <p>{{meet.lede}}</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature feature-discover">
+          <div class="feature-copy"><span class="feature-no">01 / {{meet.features.0.eyebrow}}</span><h3>{{meet.features.0.titleLine1}}<br>{{meet.features.0.titleLine2}}</h3><p>{{meet.features.0.text}}</p></div>
+          <figure class="feature-shot shot-left"><img src="/screens/discover.png" alt="{{meet.features.0.imageAlt}}" width="860" height="1864" loading="lazy" decoding="async"></figure>
+        </article>
+        <article class="feature feature-chat">
+          <figure class="feature-shot shot-right"><img src="/screens/chat.png" alt="{{meet.features.1.imageAlt}}" width="860" height="1864" loading="lazy" decoding="async"></figure>
+          <div class="feature-copy"><span class="feature-no">02 / {{meet.features.1.eyebrow}}</span><h3>{{meet.features.1.titleLine1}}<br>{{meet.features.1.titleLine2}}</h3><p>{{meet.features.1.text}}</p></div>
+        </article>
+        <article class="feature feature-voice">
+          <div class="feature-copy"><span class="feature-no">03 / {{meet.features.2.eyebrow}}</span><h3>{{meet.features.2.titleLine1}}<br>{{meet.features.2.titleLine2}}</h3><p>{{meet.features.2.text}}</p></div>
+          <figure class="feature-shot shot-left"><img src="/screens/in-call.png" alt="{{meet.features.2.imageAlt}}" width="860" height="1864" loading="lazy" decoding="async"></figure>
+        </article>
+        <article class="feature feature-moments">
+          <figure class="feature-shot shot-right"><img src="/screens/moments.png" alt="{{meet.features.3.imageAlt}}" width="860" height="1864" loading="lazy" decoding="async"></figure>
+          <div class="feature-copy"><span class="feature-no">04 / {{meet.features.3.eyebrow}}</span><h3>{{meet.features.3.titleLine1}}<br>{{meet.features.3.titleLine2}}</h3><p>{{meet.features.3.text}}</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quiet" id="quiet" aria-labelledby="quiet-title">
+      <div class="quiet-copy">
+        <p class="kicker light"><span></span>{{quiet.kicker}}</p>
+        <h2 id="quiet-title">{{quiet.titleLine1}}<br>{{quiet.titleLine2}}</h2>
+        <p>{{quiet.lede}}</p>
+        <ul class="quiet-list">
+          <li><span>01</span><div><b>{{quiet.points.0.title}}</b><p>{{quiet.points.0.text}}</p></div></li>
+          <li><span>02</span><div><b>{{quiet.points.1.title}}</b><p>{{quiet.points.1.text}}</p></div></li>
+          <li><span>03</span><div><b>{{quiet.points.2.title}}</b><p>{{quiet.points.2.text}}</p></div></li>
+          <li><span>04</span><div><b>{{quiet.points.3.title}}</b><p>{{quiet.points.3.text}}</p></div></li>
+        </ul>
+      </div>
+      <div class="quiet-poster" aria-hidden="true">
+        <div class="poster-ring"></div>
+        <p>{{quiet.posterLine1}}<br>{{quiet.posterLine2}}</p>
+        <span>soulmdo.com · {{quiet.posterTag}}</span>
+      </div>
+    </section>
+
+    <section class="section start" id="start" aria-labelledby="start-title">
+      <div class="section-head compact"><div><p class="kicker"><span></span>{{start.kicker}}</p><h2 id="start-title">{{start.title}}</h2></div></div>
+      <ol class="steps">
+        <li><span class="step-no">01</span><h3>{{start.steps.0.title}}</h3><p>{{start.steps.0.text}}</p></li>
+        <li><span class="step-no">02</span><h3>{{start.steps.1.title}}</h3><p>{{start.steps.1.text}}</p></li>
+        <li><span class="step-no">03</span><h3>{{start.steps.2.title}}</h3><p>{{start.steps.2.text}}</p></li>
+        <li><span class="step-no">04</span><h3>{{start.steps.3.title}}</h3><p>{{start.steps.3.text}}</p></li>
+      </ol>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="section-head">
+        <div><p class="kicker"><span></span>{{services.kicker}}</p><h2 id="services-title">{{services.titleLine1}}<br>{{services.titleLine2}}</h2></div>
+        <p>{{services.lede}}</p>
+      </div>
+      <div class="services-grid">
+        <a class="service-card service-social" href="/services/custom-dating-app-development/" hreflang="en"><span class="service-no">01 / {{services.items.0.tag}}</span><h3>{{services.items.0.title}}</h3><p>{{services.items.0.text}}</p><span class="service-arrow" aria-hidden="true">↗</span></a>
+        <a class="service-card service-im" href="/services/instant-messaging-app-development/" hreflang="en"><span class="service-no">02 / {{services.items.1.tag}}</span><h3>{{services.items.1.title}}</h3><p>{{services.items.1.text}}</p><span class="service-arrow" aria-hidden="true">↗</span></a>
+        <a class="service-card service-business" href="/services/business-communication-software/" hreflang="en"><span class="service-no">03 / {{services.items.2.tag}}</span><h3>{{services.items.2.title}}</h3><p>{{services.items.2.text}}</p><span class="service-arrow" aria-hidden="true">↗</span></a>
+        <a class="service-card service-trade" href="/services/global-trade-communication-software/" hreflang="en"><span class="service-no">04 / {{services.items.3.tag}}</span><h3>{{services.items.3.title}}</h3><p>{{services.items.3.text}}</p><span class="service-arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="services-contact">
+        <p><small>{{services.wechatLabel}}</small><strong>{{services.wechatId}}</strong></p>
+        <p class="services-note">{{services.note}}</p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <div><p class="kicker"><span></span>{{faq.kicker}}</p><h2 id="faq-title">{{faq.titleLine1}}<br>{{faq.titleLine2}}</h2></div>
+        <p>{{faq.lede}}</p>
+      </div>
+      <div class="faq-list">
+        <details><summary>{{faq.items.0.q}}</summary><p>{{faq.items.0.a}}</p></details>
+        <details><summary>{{faq.items.1.q}}</summary><p>{{faq.items.1.a}}</p></details>
+        <details><summary>{{faq.items.2.q}}</summary><p>{{faq.items.2.a}}</p></details>
+        <details><summary>{{faq.items.3.q}}</summary><p>{{faq.items.3.a}}</p></details>
+        <details><summary>{{faq.items.4.q}}</summary><p>{{faq.items.4.a}}</p></details>
+        <details><summary>{{faq.items.5.q}}</summary><p>{{faq.items.5.a}}</p></details>
+        <details><summary>{{faq.items.6.q}}</summary><p>{{faq.items.6.a}}</p></details>
+      </div>
+    </section>
+
+    <section class="final-cta" aria-label="{{a11y.finalCta}}">
+      <div>
+        <p class="kicker light"><span></span>{{finalCta.kicker}}</p>
+        <h2>{{finalCta.title}}</h2>
+        <p>{{finalCta.text}}</p>
+      </div>
+      <div class="final-actions">
+        <button class="btn btn-light" type="button" data-entry>{{hero.start}} <span aria-hidden="true">↗</span></button>
+        <button class="btn btn-on-dark" type="button" data-qr>{{hero.scan}}</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top" aria-label="{{a11y.backToTop}}"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="brand-name">soulmdo.com<small>{{brand.sub}}</small></span></a>
+    <p>{{footer.tagline}}</p>
+    <div class="footer-links"><a href="#meet">{{nav.meet}}</a><a href="#quiet">{{footer.privacy}}</a><a href="#start">{{nav.start}}</a><a href="#services">{{nav.services}}</a><a href="#app">{{hero.download}}</a><a href="#faq">{{nav.faq}}</a><a href="https://github.com/wuzhiguoyy/dating-fourm-official-website" target="_blank" rel="noopener">GitHub ↗</a><a href="#top">{{footer.backToTop}}</a></div>
+    <small>© <span id="copyrightYear">2026</span> soulmdo.com</small>
+  </footer>
+
+  <dialog class="qr-dialog" id="qrDialog" aria-labelledby="qrTitle">
+    <button class="qr-close" type="button" aria-label="{{a11y.close}}" data-qr-close>×</button>
+    <p class="kicker"><span></span>{{qr.kicker}}</p>
+    <h2 id="qrTitle">{{qr.title}}</h2>
+    <p class="qr-desc">{{qr.desc}}</p>
+    <div class="qr-box"><img id="qrImage" src="/assets/qr-h5.svg?v=20261222" alt="{{qr.imageAlt}}" width="320" height="320"></div>
+    <a class="btn btn-primary qr-open" id="openH5Link" href="#">{{qr.open}} <span aria-hidden="true">↗</span></a>
+    <p class="qr-url" id="qrUrl"></p>
+    <p class="qr-note">{{qr.note}}</p>
+  </dialog>
+
+  <dialog class="qr-dialog app-dialog" id="appDialog" aria-labelledby="appDialogTitle">
+    <button class="qr-close" type="button" aria-label="{{a11y.close}}" data-app-dialog-close>×</button>
+    <p class="kicker"><span></span>{{appDialog.kicker}}</p>
+    <h2 id="appDialogTitle">{{appDialog.title}}</h2>
+    <p class="qr-desc" id="appDialogText"></p>
+    <div class="app-dialog-actions">
+      <a class="btn btn-primary qr-open" id="appDialogAction" href="#">{{app.openMobile}}</a>
+      <button class="btn btn-text" type="button" data-app-dialog-close>{{appDialog.dismiss}}</button>
+    </div>
+  </dialog>
+</body>
+</html>

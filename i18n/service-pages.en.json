@@ -1,0 +1,352 @@
+{
+  "hub": {
+    "title": "Custom Software Development for Social, Messaging & Trade Communication | soulmdo",
+    "description": "Custom software development for dating and social apps, instant messaging platforms, business communication and global trade communication. Build an Android, H5, PC or mini program product with soulmdo. WeChat wxgsdc.",
+    "eyebrow": "SOFTWARE DEVELOPMENT · SOULMDO.COM",
+    "headline": "Software that helps people talk, connect and do business across borders.",
+    "lede": "Choose the product you want to build. Each service is grounded in soulmdo’s own multi-platform social product and our experience across discovery, messaging and communication workflows.",
+    "introHeading": "Four ways we can help",
+    "introText": "Whether you are validating a new idea or replacing a tool that no longer fits, start with the workflow that matters most. We scope a focused first release, then iterate.",
+    "ctaTitle": "Not sure which service fits your project?",
+    "ctaText": "Tell us who needs to talk to whom, and what makes that conversation difficult today. We will help you shape the first version."
+  },
+  "pages": [
+    {
+      "slug": "custom-dating-app-development",
+      "navLabel": "Dating app development",
+      "shortTitle": "Custom dating app development",
+      "tag": "SOCIAL & DATING",
+      "metaTitle": "Custom Dating App Development | Interest-Based Dating Apps — soulmdo",
+      "metaDescription": "Custom dating app development for interest-based matching, profiles, moments, private chat and voice calls. Launch a social dating product for Android, H5, WeChat Mini Program or PC with soulmdo. WeChat wxgsdc.",
+      "eyebrow": "SOCIAL & DATING APP DEVELOPMENT",
+      "headline": "Custom dating app development for connections that feel human.",
+      "lede": "We help founders and established brands build interest-based dating and friendship products — from the first user journey to a working app people can use on multiple platforms.",
+      "highlights": [
+        "Interest-based matching and discovery",
+        "Private chat, voice calls and moments",
+        "Android, H5, WeChat Mini Program and PC delivery"
+      ],
+      "sections": [
+        {
+          "heading": "A dating product built around shared interests",
+          "paragraphs": [
+            "The strongest dating apps give people a reason to start talking. We design the matching and discovery experience around interests, intent and context — not just a stack of profile cards.",
+            "We can build a new product from scratch or reshape an existing concept into a focused first release."
+          ],
+          "bullets": [
+            "Onboarding with interests, location and profile details",
+            "Discovery hub with filters, curated topics and recommendations",
+            "Detailed profiles, moments feeds and social proof",
+            "Likes, matches or invitation-based conversations"
+          ]
+        },
+        {
+          "heading": "Messaging, voice and the features around them",
+          "paragraphs": [
+            "The best dating experience does not stop at a match. We build the conversation layer and supporting features that turn a first hello into a real relationship."
+          ],
+          "bullets": [
+            "One-to-one text, emoji and image messages",
+            "Message recall, retry and local chat history",
+            "WebRTC one-to-one voice calls where the platform supports them",
+            "Notifications, unread counts and account security",
+            "Blocking, reporting, content moderation and appeal flows"
+          ]
+        },
+        {
+          "heading": "One codebase, multiple ways to meet",
+          "paragraphs": [
+            "We use uni-app and Vue 3 to build a shared application core with platform-specific experiences where they matter. That lets you test a market faster without maintaining unrelated codebases.",
+            "Platform features such as native sign-in and voice calls depend on the target platform and your own service accounts. We will define a launch scope that matches the channels your customers actually use."
+          ],
+          "bullets": [
+            "Android app with native Google sign-in support",
+            "Responsive H5 for mobile browsers and QR sharing",
+            "WeChat Mini Program for social discovery and messaging",
+            "Companion PC web experience for larger screens"
+          ]
+        },
+        {
+          "heading": "How a dating app project moves forward",
+          "paragraphs": [
+            "You can start with a smaller product — email sign-up, discovery, profiles and messaging — then add richer social, voice or subscription features after real users respond."
+          ],
+          "bullets": [
+            "Discovery: product goals, target users, must-have flows and launch channels",
+            "Prototype: information architecture, key screens and user journeys",
+            "Build: milestone-based delivery with reviewable releases",
+            "Launch: store or web deployment, analytics and a prioritized next-release list"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a dating app from scratch?",
+          "a": "Yes. We start with your target audience, business model and launch channels, then design and build a first release around the most important user journeys. We can also work with an existing design or prototype."
+        },
+        {
+          "q": "Do you build dating apps for Android and web?",
+          "a": "We build Android, H5 and PC web experiences. WeChat Mini Program is available for social discovery and messaging; voice calls are not included there in the current soulmdo implementation. An iOS project configuration is included, while Apple signing and App Store release depend on your Apple developer account."
+        },
+        {
+          "q": "Can the app include voice and video calls?",
+          "a": "We can build one-to-one voice calling with WebRTC on supported App and H5 targets. Video calling, group calls and other real-time features can be scoped after the first release."
+        }
+      ],
+      "ctaTitle": "Have a dating app idea?",
+      "ctaText": "Tell us who you want to help meet and which platforms you want to launch on. We will suggest a practical first version."
+    },
+    {
+      "slug": "instant-messaging-app-development",
+      "navLabel": "Instant messaging app development",
+      "shortTitle": "Instant messaging app development",
+      "tag": "IM / REAL-TIME MESSAGING",
+      "metaTitle": "Instant Messaging App Development | Custom IM & Chat Apps — soulmdo",
+      "metaDescription": "Custom instant messaging app development with direct and group chat, image and file sharing, message status, offline notifications and multi-device sync. Build an IM product across Android, H5, PC and backend with soulmdo. WeChat wxgsdc.",
+      "eyebrow": "INSTANT MESSAGING DEVELOPMENT",
+      "headline": "Instant messaging software built around how your users actually talk.",
+      "lede": "Whether you need a focused one-to-one chat product, a community messenger or the messaging layer inside a larger platform, we design the experience and build the apps and backend together.",
+      "highlights": [
+        "Direct and group conversations",
+        "Realtime delivery, notifications and media sharing",
+        "App, web and backend built as one product"
+      ],
+      "sections": [
+        {
+          "heading": "Messaging features your users expect",
+          "paragraphs": [
+            "A good messenger feels instant, remembers where the conversation stopped and stays out of the way. We build the complete customer-facing chat experience, not just a message list."
+          ],
+          "bullets": [
+            "One-to-one and group conversations",
+            "Text, emoji, images and file sharing",
+            "Sent, delivered and read states with recall and retry",
+            "Unread counts, mentions, pinned chats and mute controls",
+            "Conversation search, replies and local or cloud history",
+            "Push notifications and offline message delivery"
+          ]
+        },
+        {
+          "heading": "Realtime architecture and reliable delivery",
+          "paragraphs": [
+            "We build the realtime layer, API, data model, media upload path and notification flow as one system. That makes message ordering, reconnect behaviour and unread state part of the product design instead of an afterthought."
+          ],
+          "bullets": [
+            "WebSocket messaging with presence and reconnect handling",
+            "Message ordering, delivery states and resend logic",
+            "Media upload with resumable transfer for larger files",
+            "Secure access controls and account-level data isolation",
+            "Notification routing for mobile, web and email where required"
+          ]
+        },
+        {
+          "heading": "Make it fit your business",
+          "paragraphs": [
+            "The right messaging product depends on who is talking and why. We shape the same core capabilities around the workflow your users already understand."
+          ],
+          "bullets": [
+            "Marketplace buyer-seller conversations",
+            "Interest-based community and friendship messaging",
+            "Customer support and client communication",
+            "Internal team and partner messaging"
+          ]
+        },
+        {
+          "heading": "From focused first release to full product",
+          "paragraphs": [
+            "A sensible first release often includes account access, one-to-one chat, media messages, push notifications and an admin moderation view. Group chat, delivery receipts, translation, bots and richer integrations can follow after the core experience is proven."
+          ],
+          "bullets": [
+            "Define the conversation types, retention rules and trust requirements",
+            "Ship a reviewable messaging MVP on your priority platforms",
+            "Measure delivery, response and retention, then expand the roadmap"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a messaging app from scratch?",
+          "a": "Yes. We can cover product design, front end, realtime backend, APIs, media uploads and notifications. We will recommend a focused first release based on your users, budget and launch channels."
+        },
+        {
+          "q": "Which platforms can you deliver?",
+          "a": "Our delivery experience includes Android, H5, WeChat Mini Program and PC web, with shared Vue and uni-app code where appropriate. Voice calls are currently supported on App and H5 rather than WeChat Mini Program."
+        },
+        {
+          "q": "Can you add messaging to my existing product?",
+          "a": "Yes. We can integrate a messaging layer through APIs or build a standalone app that connects to your existing accounts and business data. The first step is to review your current stack and access model."
+        }
+      ],
+      "ctaTitle": "Have an IM product in mind?",
+      "ctaText": "Describe who will chat, which media they need and where they will use it. We will map the smallest useful first release."
+    },
+    {
+      "slug": "business-communication-software",
+      "navLabel": "Business communication software",
+      "shortTitle": "Business communication software",
+      "tag": "BUSINESS / CUSTOMER COMMUNICATION",
+      "metaTitle": "Business Communication Software Development | Client & Team Messaging — soulmdo",
+      "metaDescription": "Custom business communication software for client messaging, inquiry follow-up, shared inboxes, team collaboration, roles and notifications. Build a secure workflow on web and mobile with soulmdo. WeChat wxgsdc.",
+      "eyebrow": "BUSINESS COMMUNICATION SOFTWARE",
+      "headline": "Business communication software your team will actually use.",
+      "lede": "Bring customer conversations, internal handovers and follow-up into one clear workflow — built around the way your business already talks to clients and each other.",
+      "highlights": [
+        "Client and team conversations in one place",
+        "Clear ownership, handovers and follow-up",
+        "Roles, permissions and workflow integrations"
+      ],
+      "sections": [
+        {
+          "heading": "A shared place for customer conversations",
+          "paragraphs": [
+            "When sales, support and operations use different inboxes, customers repeat themselves and opportunities slip through. We build a communication workspace that keeps the full context in the right place."
+          ],
+          "bullets": [
+            "Shared team inboxes and assigned conversations",
+            "Customer profiles and conversation history",
+            "Internal notes that customers never see",
+            "File, image and document sharing",
+            "Notifications for new messages, mentions and overdue replies"
+          ]
+        },
+        {
+          "heading": "Turn conversations into follow-through",
+          "paragraphs": [
+            "Communication is not finished when a message is read. We connect chat to the next action so inquiries, approvals and customer requests do not disappear in someone’s personal inbox."
+          ],
+          "bullets": [
+            "Inquiry intake, routing and ownership",
+            "Status stages, reminders, due dates and follow-up tasks",
+            "Internal escalations and structured handovers",
+            "Customer-facing updates and shared message templates",
+            "Simple reports for response time, workload and backlog"
+          ]
+        },
+        {
+          "heading": "Control, visibility and integrations",
+          "paragraphs": [
+            "Your team needs to move quickly without losing control of customer data. We design access rules and auditability from the start and connect the new workflow to the tools you already use."
+          ],
+          "bullets": [
+            "Roles and granular permissions",
+            "Audit logs, retention rules and data export",
+            "Integrations with CRM, order, support or email tools",
+            "Single sign-on and directory integration where required",
+            "Web, Android and mobile web access"
+          ]
+        },
+        {
+          "heading": "Built for your team, not the average team",
+          "paragraphs": [
+            "Off-the-shelf tools make you adapt to their idea of a sales process or support queue. A custom business communication product keeps the familiar parts and changes the workflow that is slowing your team down."
+          ],
+          "bullets": [
+            "Start with one team, region or customer segment",
+            "Map every handoff before committing to a UI",
+            "Launch a focused workflow, train users, then expand"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How is this different from using an off-the-shelf chat tool?",
+          "a": "A custom product fits your exact handovers, data model, permissions and customer journey. Off-the-shelf software is often the right first step; we can also extend it through integrations instead of rebuilding everything."
+        },
+        {
+          "q": "Can it integrate with our CRM or existing systems?",
+          "a": "Yes, where those systems offer an API or import/export route. We review the integration points during discovery and prioritize the connections that remove the most manual work."
+        },
+        {
+          "q": "Can our team use it on phones?",
+          "a": "We can deliver responsive web and Android clients, with push notifications where the platform supports them. The right mix depends on whether employees work at desks, on the road or in the field."
+        }
+      ],
+      "ctaTitle": "Have a communication workflow to improve?",
+      "ctaText": "Show us where conversations get stuck today. We will help you define a practical product around your team and customers."
+    },
+    {
+      "slug": "global-trade-communication-software",
+      "navLabel": "Global trade communication software",
+      "shortTitle": "Global trade communication software",
+      "tag": "GLOBAL TRADE / CROSS-BORDER",
+      "metaTitle": "Global Trade Communication Software | Multilingual B2B Messaging — soulmdo",
+      "metaDescription": "Custom global trade communication software for buyers, sellers and suppliers: multilingual B2B messaging, document sharing, inquiry follow-up and multi-time-zone workflows. Build your cross-border trade communication platform with soulmdo. WeChat wxgsdc.",
+      "eyebrow": "GLOBAL TRADE COMMUNICATION SOFTWARE",
+      "headline": "Global trade communication without the lost messages.",
+      "lede": "Give buyers, sellers and suppliers one shared place to discuss inquiries, share documents and keep every decision connected to the deal.",
+      "highlights": [
+        "Buyer, seller and supplier messaging in context",
+        "Language and time-zone friendly workflows",
+        "Documents, inquiries and follow-up in one thread"
+      ],
+      "sections": [
+        {
+          "heading": "Keep every conversation attached to the deal",
+          "paragraphs": [
+            "In cross-border trade, the important details are scattered across email threads, chat apps and spreadsheets. We build communication software that keeps each message connected to the buyer, supplier, inquiry or order it belongs to."
+          ],
+          "bullets": [
+            "Buyer, seller and supplier roles with secure access",
+            "Direct messages with shared thread history",
+            "Inquiry, quotation and follow-up context beside the chat",
+            "Sample, catalog and specification sharing",
+            "Status, ownership and reminders for open conversations"
+          ]
+        },
+        {
+          "heading": "Language and time zones built into the workflow",
+          "paragraphs": [
+            "A trade conversation often crosses languages and working hours. We can build a localized interface for your team and partners, and integrate translation services into a human-reviewed workflow so meaning stays clear."
+          ],
+          "bullets": [
+            "Multilingual interface and localized product information",
+            "Optional machine translation with human review",
+            "Time-zone aware timestamps and availability hints",
+            "Notification preferences for different regions",
+            "Language-specific templates for common trade replies"
+          ]
+        },
+        {
+          "heading": "Documents and trade context in one place",
+          "paragraphs": [
+            "A trade relationship depends on catalogs, drawings, certificates and order updates. We make those files easy to find next to the conversation and to the order or inquiry they support."
+          ],
+          "bullets": [
+            "Document upload, preview and version history",
+            "Product, SKU and order references in messages",
+            "Delivery, logistics and payment update threads",
+            "Exportable conversation records for internal review"
+          ]
+        },
+        {
+          "heading": "Security, access and rollout",
+          "paragraphs": [
+            "Trade data can involve commercially sensitive pricing, suppliers and documents. We design roles, retention rules and audit trails around your risk model and can start with one trade lane or supplier group before expanding."
+          ],
+          "bullets": [
+            "Role-based access and tenant isolation",
+            "Audit logs and controlled data retention",
+            "Web and mobile access for teams in different regions",
+            "Phased rollout with a focused pilot group"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a multilingual B2B messaging platform?",
+          "a": "Yes. We can localize the interface for your markets and integrate translation services for message workflows. You decide where machine translation is appropriate and where a human must review the result."
+        },
+        {
+          "q": "Can it translate messages automatically?",
+          "a": "We can integrate machine translation from a provider you choose, with human review, glossaries and confidence or review states where quality matters. Translation quality and data usage depend on your language pairs and provider."
+        },
+        {
+          "q": "Do you build for buyers, sellers or both?",
+          "a": "Both sides can have appropriate access. We design the permissions around who needs to see an inquiry, quote, order or document, then keep the conversation history in the same context for both parties."
+        }
+      ],
+      "ctaTitle": "Planning a cross-border trade communication product?",
+      "ctaText": "Tell us where your trade conversations happen today and what gets lost between email, chat and spreadsheets. We will suggest a focused pilot."
+    }
+  ]
+}

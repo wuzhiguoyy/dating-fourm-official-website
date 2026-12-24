@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "soulmdo.com | Amistad en la misma sintonía · Social · Mensajería y software a medida",
+    "description": "soulmdo.com es una comunidad global de amistad basada en intereses compartidos: registro por correo, personas en tu misma sintonía, mensajes, fotos y llamadas de voz uno a uno. También desarrollamos software a medida: apps sociales / de citas, mensajería instantánea (IM), comunicación empresarial y comunicación para comercio internacional. WeChat: wxgsdc.",
+    "keywords": "soulmdo.com,soulmdo,amistades por intereses,amistad en la misma sintonía,chat de voz,registro con correo electrónico,mensajería instantánea,software IM,comunicación empresarial,comunicación para comercio internacional,desarrollo de apps sociales,apps de citas a medida,desarrollo de software,WeChat wxgsdc",
+    "ogDescription": "Una comunidad global de amistad basada en intereses compartidos y desarrollo a medida: social, mensajería instantánea, comunicación empresarial y comercio internacional. WeChat: wxgsdc.",
+    "shareImageAlt": "soulmdo.com: amistad y software de comunicación a medida",
+    "twitterTitle": "soulmdo.com | Amistad en tu misma sintonía y software a medida",
+    "twitterDescription": "Amistad por intereses y desarrollo a medida: social, IM, comunicación empresarial y comercio internacional. WeChat: wxgsdc."
+  },
+  "a11y": {
+    "skipToMain": "Saltar al contenido principal",
+    "brandHome": "Inicio de soulmdo.com",
+    "primaryNav": "Navegación principal",
+    "principles": "Los tres principios de soulmdo.com",
+    "finalCta": "Empezar a usar soulmdo.com",
+    "backToTop": "Volver al inicio",
+    "close": "Cerrar",
+    "language": "Elegir idioma"
+  },
+  "brand": {
+    "sub": "AMISTAD GLOBAL"
+  },
+  "nav": {
+    "meet": "Cómo conocer gente",
+    "quiet": "Límites con calma",
+    "start": "Empezar",
+    "app": "App",
+    "faq": "Preguntas frecuentes",
+    "enter": "Abrir soulmdo.com",
+    "services": "Desarrollo"
+  },
+  "hero": {
+    "kicker": "AMISTAD GLOBAL · soulmdo.com",
+    "titleLine1": "Escucha lo que resuena,",
+    "titleLine2": "y acércate sin prisa.",
+    "lede": "soulmdo.com es una comunidad global de amistad que nace de los intereses compartidos. No hay prisa por ser alguien en particular: empieza por un gusto en común, conversa un rato con alguien en tu misma sintonía al otro lado del mundo o, simplemente, escucha una voz.",
+    "start": "Empezar a conversar",
+    "scan": "Escanear con el teléfono",
+    "download": "Descargar la app",
+    "hint": "En computadora, entra directo a la versión de escritorio · En el teléfono, escanea para abrir la versión móvil · En Android puedes descargar la app",
+    "imageAlt": "Captura de la Sala de Descubrimiento de soulmdo.com: Sintonía de hoy, Radar de Sintonía y Temas seleccionados",
+    "noteATitle": "En este momento",
+    "noteAText": "Alguien en tu misma sintonía está en línea",
+    "noteBTitle": "Sintonía de hoy",
+    "noteBText": "Empieza por un gusto en común"
+  },
+  "promises": [
+    {
+      "title": "Todo empieza por un gusto en común",
+      "text": "Radar de Sintonía · Temas seleccionados · Varios idiomas"
+    },
+    {
+      "title": "Las conversaciones se quedan en tu navegador",
+      "text": "Sin historial de chat en la nube"
+    },
+    {
+      "title": "Una voz es solo un encuentro",
+      "text": "No se graba · No se guarda · No se crea historial de llamadas"
+    }
+  ],
+  "app": {
+    "kicker": "SOULMDO APP",
+    "titleLine1": "Tu sintonía,",
+    "titleLine2": "en tu bolsillo.",
+    "lede": "La versión de soulmdo App para Android se instala desde un APK. Antes de que descargues, identificamos tu dispositivo y te indicamos los pasos de instalación que corresponden.",
+    "detecting": "Identificando tu dispositivo…",
+    "download": "Descargar la app para Android",
+    "openMobile": "Abrir la versión móvil",
+    "noteAndroid": ": toca el botón de descarga para obtener el APK. Cuando termine la descarga, sigue las indicaciones del sistema para permitir la instalación de aplicaciones desde el navegador y toca «Instalar».",
+    "noteIos": ": iOS no puede instalar APK; usa la versión móvil por ahora. Cuando la versión de la App Store esté disponible, el enlace aparecerá en esta página.",
+    "wordKicker": "LO SOCIAL, PRIMERO LA VOZ",
+    "wordMark": "ANDROID · APK"
+  },
+  "meet": {
+    "kicker": "CÓMO SE SIENTE",
+    "titleLine1": "Primero, un encuentro.",
+    "titleLine2": "Después, las palabras.",
+    "lede": "En soulmdo.com, conocer a alguien no se trata de deslizar tarjetas sin fin. Entra a partir de un interés, descubre las razones para sintonizar y, cuando quieras, di las primeras palabras.",
+    "features": [
+      {
+        "eyebrow": "DESCUBRIR",
+        "titleLine1": "Sin prisa por encontrar pareja:",
+        "titleLine2": "primero, gente en tu sintonía.",
+        "text": "Radar de Sintonía, En línea ahora y Temas seleccionados te dan de qué hablar antes de elegir con quién hablar. Toca una etiqueta y conoce a personas a las que les gustan las mismas cosas.",
+        "imageAlt": "Sala de Descubrimiento de soulmdo.com: encuentra amistades en tu misma sintonía a partir de intereses compartidos"
+      },
+      {
+        "eyebrow": "CONVERSAR",
+        "titleLine1": "Con una sola frase,",
+        "titleLine2": "la conversación fluye.",
+        "text": "El asistente de soulmdo.com te sugiere un rompehielos sencillo o puedes usar una respuesta rápida. Aquí tienes texto, emojis e imágenes; nada se envía en tu nombre.",
+        "imageAlt": "Interfaz de chat privado en línea de soulmdo.com"
+      },
+      {
+        "eyebrow": "VOZ",
+        "titleLine1": "Escucha una voz,",
+        "titleLine2": "más cerca de lo que crees.",
+        "text": "Cuando quieras, inicia una llamada de voz uno a uno. El tiempo empieza a contar solo cuando se conecta; silenciar o colgar queda en tus manos.",
+        "imageAlt": "Interfaz de llamada de voz uno a uno de soulmdo.com"
+      },
+      {
+        "eyebrow": "MOMENTOS",
+        "titleLine1": "Que lo de hoy",
+        "titleLine2": "se quede en la isla.",
+        "text": "Una foto, un estado de ánimo, un lugar al que te gustaría ir. Tus Momentos son otra manera de presentarte.",
+        "imageAlt": "Interfaz del feed de Momentos de soulmdo.com para amistades por intereses"
+      }
+    ]
+  },
+  "quiet": {
+    "kicker": "UN LUGAR TRANQUILO",
+    "titleLine1": "Deja el bullicio afuera,",
+    "titleLine2": "que el espacio sea de ustedes.",
+    "lede": "Conocer a alguien no exige entregar todo de ti. En soulmdo.com escribimos los límites en el producto y en el código: recogemos un poco menos de información y dejamos un poco más de calma.",
+    "points": [
+      {
+        "title": "Basta con un correo electrónico para empezar",
+        "text": "No necesitas número de teléfono ni dar tu nombre real. Conecta con personas de todo el mundo que comparten tu sintonía y acércate despacio, en el idioma que prefieras."
+      },
+      {
+        "title": "Las conversaciones viven solo en este navegador",
+        "text": "El historial de chat se guarda en el navegador que usas ahora. No caduca automáticamente y no se sincroniza entre navegadores. Si cambias de navegador, no verás las conversaciones anteriores; si vuelves al original sin borrar los datos del sitio, seguirán ahí."
+      },
+      {
+        "title": "Las llamadas existen solo en el momento",
+        "text": "La voz uno a uno no se graba, no se guarda ni se convierte en un registro de llamadas. Si la rechazas, se agota el tiempo o cuelgas, ya está: cuando termina, termina."
+      },
+      {
+        "title": "Si no es lo tuyo, déjalo ir con suavidad",
+        "text": "Cuando bloqueas a alguien, dejan de verse mutuamente y ninguno de los dos puede enviar mensajes privados ni iniciar una llamada de voz. Un reporte puede incluir como evidencia el historial de chat reciente guardado en el navegador actual."
+      }
+    ],
+    "posterLine1": "Primero escucha,",
+    "posterLine2": "luego conoce.",
+    "posterTag": "PRIMERO LA VOZ"
+  },
+  "start": {
+    "kicker": "ENCUENTRA TU SINTONÍA",
+    "title": "Todo empieza con un «hola».",
+    "steps": [
+      {
+        "title": "Escribe tu correo electrónico",
+        "text": "Deja tu correo, verifícalo y crea una contraseña. Sin número de teléfono ni presentación obligatoria que llenar."
+      },
+      {
+        "title": "Cuéntanos qué te gusta",
+        "text": "Elige de 2 a 5 etiquetas de interés y escribe una breve presentación. Que te encuentren las personas en tu misma sintonía."
+      },
+      {
+        "title": "Descubre quién comparte tu sintonía",
+        "text": "Explora la Sala de Descubrimiento, filtra por interés u otros criterios y visita los perfiles que te den ganas de decir «hola»."
+      },
+      {
+        "title": "Empieza a conversar",
+        "text": "Envía texto, emojis o imágenes, o invita a alguien a una llamada. No hay prisa por responder: todo a tu ritmo."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "PREGUNTAS · RESPUESTAS",
+    "titleLine1": "Primero, conócenos.",
+    "titleLine2": "Después, acércate un poco.",
+    "lede": "Aquí encontrarás todo lo que quieres saber sobre soulmdo.com: cómo funciona la amistad, el registro con correo, el historial de chat y las llamadas de voz.",
+    "items": [
+      {
+        "q": "¿Qué es soulmdo.com?",
+        "a": "soulmdo.com es una comunidad global de amistad que nace de los intereses compartidos. Puedes partir de un interés en común o de un tema seleccionado, descubrir a personas en tu misma sintonía, enviar texto, emojis e imágenes y, cuando ambos quieran, iniciar una llamada de voz uno a uno."
+      },
+      {
+        "q": "¿Necesito un número de teléfono para registrarme en soulmdo.com?",
+        "a": "No. En soulmdo.com solo necesitas un correo electrónico; no se pide número de teléfono. Verifica tu correo, crea una contraseña y elige de 2 a 5 etiquetas de interés para empezar a conocer personas en tu misma sintonía."
+      },
+      {
+        "q": "¿Dónde se guarda el historial de chat?",
+        "a": "El historial de chat se guarda en el almacenamiento local IndexedDB del navegador que usas ahora. No hay un historial de chat en la nube que se sincronice entre navegadores. Si cambias de navegador no verás las conversaciones anteriores; si vuelves al original sin borrar los datos del sitio, seguirán ahí."
+      },
+      {
+        "q": "¿Las llamadas de voz se graban o se guardan?",
+        "a": "No. Las llamadas de voz de soulmdo.com son llamadas en tiempo real uno a uno. No se graban, no se guardan, no se transcriben y tampoco generan historial de llamadas ni notificaciones de llamadas perdidas."
+      },
+      {
+        "q": "¿Cómo me registro en soulmdo.com?",
+        "a": "Regístrate con tu correo electrónico en el sitio web de soulmdo.com y verifícalo. Crea una contraseña, elige de 2 a 5 etiquetas de interés y podrás empezar a explorar y conversar. soulmdo.com no requiere número de teléfono."
+      },
+      {
+        "q": "¿Cómo accedo a las versiones de escritorio y móvil de soulmdo.com?",
+        "a": "Haz clic en «Empezar a conversar» en el sitio web de soulmdo.com: en una computadora entras directo a la versión de escritorio; en el teléfono se abre una ventana con el código QR, donde puedes escanearlo o abrir directamente la versión móvil."
+      },
+      {
+        "q": "Además de apps de citas, ¿también desarrollan IM, comunicación empresarial y comercio internacional?",
+        "a": "Sí. Desarrollamos a medida productos sociales / de citas, de mensajería instantánea, comunicación empresarial y comercio internacional para App, H5, mini programa, PC y backend. Añade WeChat wxgsdc y cuéntanos tu necesidad."
+      }
+    ]
+  },
+  "finalCta": {
+    "kicker": "Tu sintonía te está esperando",
+    "title": "Esta noche, ¿con quién te gustaría hablar?",
+    "text": "En la computadora, entras directo a la versión de escritorio; en el teléfono, escanea el código QR para abrir la versión móvil."
+  },
+  "footer": {
+    "tagline": "Con palabras y voz, conoce despacio a quienes comparten tu sintonía.",
+    "privacy": "Privacidad y límites",
+    "backToTop": "Volver arriba ↑"
+  },
+  "qr": {
+    "kicker": "ÚNETE A soulmdo.com",
+    "title": "Abre soulmdo.com en tu teléfono.",
+    "desc": "Escanea el código QR o manténlo presionado para reconocerlo y sigue este encuentro desde tu teléfono.",
+    "imageAlt": "Código QR de la versión móvil de soulmdo.com",
+    "open": "Abrir la versión móvil directamente",
+    "note": "Si ya estás en el teléfono, también puedes tocar el botón de arriba para entrar directo a la versión móvil."
+  },
+  "appDialog": {
+    "kicker": "SOULMDO APP",
+    "title": "Descargar soulmdo App",
+    "dismiss": "Entendido"
+  },
+  "schema": {
+    "organizationDescription": "soulmdo.com es una comunidad global de amistad basada en intereses compartidos, con mensajes, fotos y llamadas de voz uno a uno; también desarrolla software a medida social, de mensajería instantánea, comunicación empresarial y comercio internacional."
+  },
+  "manifest": {
+    "description": "Una comunidad global de amistad que nace de los intereses compartidos."
+  },
+  "runtime": {
+    "detect": {
+      "wechat": "Detectado: navegador integrado de WeChat · Para descargar el APK, abre esta página en el navegador del sistema",
+      "ios": "Detectado: iPhone / iPad · iOS no puede instalar APK directamente",
+      "android": "Detectado: teléfono Android · APK disponible",
+      "androidModel": "Detectado: teléfono Android · {model} · APK disponible",
+      "harmony": "Detectado: dispositivo HarmonyOS · Si el sistema es compatible, puedes descargar el APK de Android",
+      "mobile": "Detectado: dispositivo móvil · Usa la versión móvil",
+      "desktop": "Detectado: navegador de computadora · Abre esta página en un teléfono Android para descargar"
+    },
+    "labels": {
+      "downloadReady": "Descargar el APK de Android",
+      "downloadPending": "Ver cómo descargar la app",
+      "downloadStarted": "Descarga del APK de Android iniciada · Cuando termine, abre las notificaciones o la lista de descargas para continuar la instalación",
+      "androidPhone": "Teléfono Android",
+      "harmonyDevice": "Dispositivo HarmonyOS",
+      "openMobile": "Abrir la versión móvil",
+      "dismiss": "Entendido"
+    },
+    "dialogs": {
+      "wechat": {
+        "title": "Abre la página en el navegador",
+        "text": "El navegador integrado de WeChat bloquea la descarga de APK. Toca «…» en la esquina superior derecha → «Abrir en el navegador», luego vuelve y toca de nuevo «Descargar». También puedes abrir primero la versión móvil de soulmdo.",
+        "action": "Abrir la versión móvil"
+      },
+      "iosAppStore": {
+        "title": "Ve a la App Store",
+        "text": "Detectamos un iPhone / iPad. Instala soulmdo App desde la App Store.",
+        "action": "Ir a la App Store"
+      },
+      "iosNoApk": {
+        "title": "Los iPhone / iPad no pueden instalar APK",
+        "text": "Detectamos un dispositivo iOS. iOS no permite instalar APK de Android, así que, por ahora, usa la versión móvil de soulmdo. Cuando la versión de la App Store esté disponible, el enlace aparecerá aquí.",
+        "action": "Abrir la versión móvil"
+      },
+      "androidPending": {
+        "title": "El APK de Android estará disponible pronto",
+        "text": "Dispositivo detectado: {device}. El paquete se está compilando y subiendo a la nube; actualiza esta página en unos minutos y vuelve a tocar «Descargar».",
+        "action": "Abrir la versión móvil"
+      },
+      "mobileUnsupported": {
+        "title": "Usa un teléfono Android para descargar",
+        "text": "El sistema de este dispositivo no permite instalar APK de Android directamente. Mientras tanto, puedes usar la versión móvil de soulmdo.",
+        "action": "Abrir la versión móvil"
+      },
+      "desktop": {
+        "title": "Abre esta página en un teléfono Android",
+        "text": "Estás en un navegador de computadora. Visita soulmdo.com desde un teléfono Android para descargar el APK; también puedes abrir la versión móvil.",
+        "action": "Abrir la versión móvil"
+      }
+    }
+  },
+  "services": {
+    "kicker": "BUILD TOGETHER · SOFTWARE Y SOLUCIONES DE COMUNICACIÓN",
+    "titleLine1": "De lo social a la comunicación,",
+    "titleLine2": "lo hacemos realidad.",
+    "lede": "soulmdo.com es un producto en producción y multiplataforma. También diseñamos y desarrollamos software a medida: apps sociales / de citas, mensajería instantánea (IM), comunicación empresarial y comunicación para comercio internacional, del prototipo y frontend/backend al despliegue.",
+    "items": [
+      {
+        "tag": "SOCIAL / DATING",
+        "title": "Apps sociales / de citas",
+        "text": "Descubrimiento por intereses, muro de momentos, chat privado, llamadas de voz, membresías y seguridad de contenido."
+      },
+      {
+        "tag": "IM",
+        "title": "Mensajería instantánea (IM)",
+        "text": "Chats individuales y grupales, imágenes y archivos, estado de mensajes, notificaciones sin conexión y sincronización multidispositivo."
+      },
+      {
+        "tag": "BUSINESS",
+        "title": "Comunicación empresarial",
+        "text": "Conversaciones con clientes, seguimiento de consultas, colaboración de equipo, permisos y notificaciones de negocio."
+      },
+      {
+        "tag": "GLOBAL TRADE",
+        "title": "Comunicación para comercio internacional",
+        "text": "Conversaciones multilingües y con múltiples zonas horarias entre compradores, vendedores y proveedores para flujos comerciales."
+      }
+    ],
+    "note": "Social · citas · IM · comunicación empresarial · comercio internacional — desarrollo a medida.",
+    "wechatLabel": "WeChat",
+    "wechatId": "wxgsdc",
+    "linkLabel": "Añadir WeChat wxgsdc"
+  }
+}

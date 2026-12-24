@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "title": "soulmdo.com｜同频交友 · 兴趣社交 · IM即时通信 · 软件定制",
+    "description": "soulmdo.com 是以共同兴趣为起点的全球交友社区，支持邮箱注册、发现同频的人、文字图片聊天与一对一语音通话；同时承接社交/交友、IM即时通信、生意通讯、商务通信、全球贸易通讯等软件定制开发，微信 wxgsdc。",
+    "keywords": "soulmdo.com,soulmdo,兴趣交友,同频交友,全球交友,在线交友,兴趣社交,文字聊天,图片聊天,语音聊天,语音聊天交友,一对一语音,邮箱注册,不用手机号注册,IM即时通信,即时通讯软件,IM软件开发,社交软件开发,交友软件定制,商务通讯,生意通讯,全球贸易通讯,微信wxgsdc",
+    "ogDescription": "以共同兴趣为起点的全球交友社区；也承接社交/交友、IM即时通信、生意通讯、商务通信与全球贸易通讯软件定制，微信 wxgsdc。",
+    "shareImageAlt": "soulmdo.com 同频交友与通信软件定制",
+    "twitterTitle": "soulmdo.com｜同频交友 · 兴趣社交 · 语音聊天 · 软件定制",
+    "twitterDescription": "共同兴趣出发的全球交友社区；提供社交、IM即时通信、商务通讯、全球贸易通讯软件定制。微信 wxgsdc。"
+  },
+  "a11y": {
+    "skipToMain": "跳到主要内容",
+    "brandHome": "soulmdo.com 首页",
+    "primaryNav": "主要导航",
+    "principles": "soulmdo.com 的三个原则",
+    "finalCta": "开始使用 soulmdo.com",
+    "backToTop": "回到首页",
+    "close": "关闭",
+    "language": "选择语言"
+  },
+  "brand": {
+    "sub": "GLOBAL FRIENDSHIP"
+  },
+  "nav": {
+    "meet": "如何相遇",
+    "quiet": "安静的边界",
+    "start": "开始",
+    "app": "App",
+    "faq": "常见问题",
+    "enter": "打开 soulmdo.com",
+    "services": "定制开发"
+  },
+  "hero": {
+    "kicker": "GLOBAL FRIENDSHIP · soulmdo.com",
+    "titleLine1": "听见同频，",
+    "titleLine2": "慢慢靠近。",
+    "lede": "soulmdo.com 是一个以共同兴趣为起点的全球交友社区。不急着成为谁，从一份共同的喜欢开始，和世界另一头同频的人聊两句，或者听听声音。",
+    "start": "开始聊天",
+    "scan": "手机扫码",
+    "download": "下载 App",
+    "hint": "电脑直接进入 PC 端 · 手机扫码打开 H5 · Android 可下载 App",
+    "imageAlt": "soulmdo.com 发现大厅截图：今日同频、同频雷达和精选话题",
+    "noteATitle": "正在发生",
+    "noteAText": "同频的人，刚好在线",
+    "noteBTitle": "今日同频",
+    "noteBText": "从共同喜欢开始"
+  },
+  "promises": [
+    {
+      "title": "从共同喜欢开始",
+      "text": "同频雷达 · 精选话题 · 多语言"
+    },
+    {
+      "title": "聊天留在你的浏览器",
+      "text": "不设云端聊天历史"
+    },
+    {
+      "title": "声音只是一次相遇",
+      "text": "不录音 · 不保存 · 不生成通话记录"
+    }
+  ],
+  "app": {
+    "kicker": "SOULMDO APP",
+    "titleLine1": "把同频，",
+    "titleLine2": "装进口袋。",
+    "lede": "Android 版 soulmdo App 支持 APK 安装。点击下载前先识别你的设备，再给出对应的安装方式。",
+    "detecting": "正在识别你的设备…",
+    "download": "下载 Android App",
+    "openMobile": "打开手机版",
+    "noteAndroid": "：点击下载 APK，完成后按系统提示允许安装来自浏览器的应用，再点“安装”。",
+    "noteIos": "：iOS 不能安装 APK，请使用手机版；App Store 版本上架后会在本页更新入口。",
+    "wordKicker": "VOICE-FIRST SOCIAL",
+    "wordMark": "ANDROID · APK"
+  },
+  "meet": {
+    "kicker": "HOW IT FEELS",
+    "titleLine1": "先遇见，",
+    "titleLine2": "再慢慢开口。",
+    "lede": "在 soulmdo.com，认识一个人不是刷不完的卡片。沿着兴趣走进来，先看见同频的理由，再把第一句话说出口。",
+    "features": [
+      {
+        "eyebrow": "DISCOVER",
+        "titleLine1": "不急着找对象，",
+        "titleLine2": "先找同频的人。",
+        "text": "同频雷达、此刻在线和精选话题，把“聊什么”放到“和谁聊”前面。点击一个标签，遇见一群有共同喜欢的人。",
+        "imageAlt": "soulmdo.com 兴趣交友发现大厅：按共同兴趣发现同频朋友"
+      },
+      {
+        "eyebrow": "CHAT",
+        "titleLine1": "一句话，",
+        "titleLine2": "也能有来有回。",
+        "text": "soulmdo.com 小助手给一句轻松的破冰建议，也可以用快捷回复。文字、表情、图片都在这里，不自动替你开口。",
+        "imageAlt": "soulmdo.com 在线聊天私信对话界面"
+      },
+      {
+        "eyebrow": "VOICE",
+        "titleLine1": "听见声音，",
+        "titleLine2": "比想象更近。",
+        "text": "愿意的时候，发起一次一对一的语音通话。接通才计时，静音或挂断都由你决定。",
+        "imageAlt": "soulmdo.com 一对一语音聊天通话界面"
+      },
+      {
+        "eyebrow": "MOMENTS",
+        "titleLine1": "把今天，",
+        "titleLine2": "留在岛上。",
+        "text": "一张照片，一句心情，一个想去的地方。你的动态，是你的另一种自我介绍。",
+        "imageAlt": "soulmdo.com 兴趣社交动态信息流界面"
+      }
+    ]
+  },
+  "quiet": {
+    "kicker": "A QUIET PLACE",
+    "titleLine1": "把热闹留在外面，",
+    "titleLine2": "把空间留给你们。",
+    "lede": "认识一个人，不需要交出全部的自己。soulmdo.com 把边界写在产品和代码里：少收一点信息，多留一点安静。",
+    "points": [
+      {
+        "title": "只用邮箱，也能开始",
+        "text": "不需要手机号和实名资料。全球同频，用你喜欢的语言慢慢靠近。"
+      },
+      {
+        "title": "聊天，只在这台浏览器",
+        "text": "聊天记录保存在当前浏览器，不设自动过期，也没有跨浏览器历史。换浏览器不会同步，换回原浏览器仍在。"
+      },
+      {
+        "title": "通话，只存在于当下",
+        "text": "一对一语音不录音、不保存、不生成通话记录。拒绝、超时、挂断，结束就是结束。"
+      },
+      {
+        "title": "不合适，就轻轻离开",
+        "text": "拉黑后双方不再互相出现，也不能私信或发起语音。举报可以带上当前浏览器里的最近聊天记录作为证据。"
+      }
+    ],
+    "posterLine1": "先听见，",
+    "posterLine2": "再认识。",
+    "posterTag": "AUDIO FIRST"
+  },
+  "start": {
+    "kicker": "FIND YOUR FREQUENCY",
+    "title": "从一句你好开始。",
+    "steps": [
+      {
+        "title": "写一封邮箱",
+        "text": "留下邮箱、验证、设置密码。没有手机号，没有必须填写的自我介绍。"
+      },
+      {
+        "title": "说说你喜欢什么",
+        "text": "选择 2–5 个兴趣标签，写下一点签名。让同频的人找到你。"
+      },
+      {
+        "title": "看见同频的人",
+        "text": "逛逛发现大厅，用兴趣或条件筛选，进入让你想认识的人的主页。"
+      },
+      {
+        "title": "开始聊天",
+        "text": "发送文字、表情或图片，也可以发出通话邀请。不急着回复，一切按你的节奏。"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "QUESTIONS · 常见问题",
+    "titleLine1": "先了解，",
+    "titleLine2": "再靠近一点点。",
+    "lede": "关于 soulmdo.com 的交友方式、邮箱注册、聊天记录和语音通话，这里一次说清楚。",
+    "items": [
+      {
+        "q": "soulmdo.com 是什么？",
+        "a": "soulmdo.com 是一个以共同兴趣为起点的全球交友社区。你可以从共同兴趣或精选话题出发，发现同频的人，发送文字、表情和图片，愿意时再发起一对一语音通话。"
+      },
+      {
+        "q": "soulmdo.com 需要手机号才能注册吗？",
+        "a": "不需要。soulmdo.com 只用邮箱注册，不需要手机号。完成邮箱验证后设置密码，再选择 2–5 个兴趣标签，就可以开始认识同频的人。"
+      },
+      {
+        "q": "聊天记录保存在哪里？",
+        "a": "聊天记录保存在当前浏览器的本地存储 IndexedDB 中，不提供跨浏览器同步的云端聊天历史。换浏览器不能看到旧记录；换回原浏览器且未清理站点数据时记录仍在。"
+      },
+      {
+        "q": "语音通话会被录音或保存吗？",
+        "a": "不会。soulmdo.com 的语音通话是一对一实时通话，不录音、不保存、不转写，也不生成通话记录或未接来电通知。"
+      },
+      {
+        "q": "soulmdo.com 怎么注册？",
+        "a": "用邮箱在 soulmdo.com 官网注册并完成邮箱验证，设置密码后选择 2–5 个兴趣标签，即可开始浏览和聊天。soulmdo.com 不需要手机号。"
+      },
+      {
+        "q": "soulmdo.com 电脑版和手机版怎么进入？",
+        "a": "在 soulmdo.com 官网点击开始聊天：电脑直接进入 PC 端；手机打开二维码弹层，可以扫码或直接打开 H5 手机版。"
+      },
+      {
+        "q": "除了交友软件，你们也能定制 IM、商务和全球贸易通讯软件吗？",
+        "a": "可以。我们承接社交/交友、IM 即时通信、生意通讯、商务通信、全球贸易通讯等产品的定制开发，支持 App、H5、小程序、PC 与后端协作。请加微信 wxgsdc 说明需求。"
+      }
+    ]
+  },
+  "finalCta": {
+    "kicker": "你的同频，正在等你",
+    "title": "今晚，想和谁说句话？",
+    "text": "电脑直接进入 PC 端；手机扫码打开 H5。"
+  },
+  "footer": {
+    "tagline": "用文字与声音，慢慢认识同频的人。",
+    "privacy": "隐私与边界",
+    "backToTop": "回到顶部 ↑"
+  },
+  "qr": {
+    "kicker": "JOIN soulmdo.com",
+    "title": "用手机，打开 soulmdo.com。",
+    "desc": "扫一扫二维码，或长按识别，在手机上继续这段相遇。",
+    "imageAlt": "soulmdo.com H5 手机端二维码",
+    "open": "直接打开手机版",
+    "note": "当前是手机端时，也可以直接点上面的按钮进入手机版。"
+  },
+  "appDialog": {
+    "kicker": "SOULMDO APP",
+    "title": "下载 soulmdo App",
+    "dismiss": "知道了"
+  },
+  "schema": {
+    "organizationDescription": "soulmdo.com 是以共同兴趣为起点的全球交友社区，支持文字、图片聊天和一对一语音通话；同时提供社交/交友、IM即时通信、商务通讯与全球贸易通讯软件定制开发。"
+  },
+  "manifest": {
+    "description": "以共同兴趣为起点的全球交友社区。"
+  },
+  "runtime": {
+    "detect": {
+      "wechat": "已识别：微信内置浏览器 · 下载 APK 需在系统浏览器中打开",
+      "ios": "已识别：iPhone / iPad · iOS 不能直接安装 APK",
+      "android": "已识别：Android 手机 · 可下载 APK",
+      "androidModel": "已识别：Android 手机 · {model} · 可下载 APK",
+      "harmony": "已识别：HarmonyOS 设备 · 系统兼容时可下载 Android APK",
+      "mobile": "已识别：移动设备 · 使用手机版",
+      "desktop": "已识别：电脑浏览器 · 请用 Android 手机打开本页下载"
+    },
+    "labels": {
+      "downloadReady": "下载 Android 安装包",
+      "downloadPending": "查看 App 下载方式",
+      "downloadStarted": "已开始下载 Android 安装包 · 下载完成后请打开通知或下载列表继续安装",
+      "androidPhone": "Android 手机",
+      "harmonyDevice": "HarmonyOS 设备",
+      "openMobile": "打开手机版",
+      "dismiss": "知道了"
+    },
+    "dialogs": {
+      "wechat": {
+        "title": "请在浏览器中打开",
+        "text": "微信内置浏览器会拦截 APK 下载。请点击右上角「…」→「在浏览器打开」，再回来点下载。也可以先打开 soulmdo 手机版。",
+        "action": "打开手机版"
+      },
+      "iosAppStore": {
+        "title": "前往 App Store",
+        "text": "已识别到 iPhone / iPad。请从 App Store 安装 soulmdo App。",
+        "action": "前往 App Store"
+      },
+      "iosNoApk": {
+        "title": "iPhone / iPad 不能安装 APK",
+        "text": "已识别到 iOS 设备。iOS 不允许安装 Android APK，请先使用 soulmdo 手机版；App Store 版本上架后会在这里更新入口。",
+        "action": "打开手机版"
+      },
+      "androidPending": {
+        "title": "Android 安装包即将开放",
+        "text": "已识别到 {device}。安装包正在云打包/上传，稍后刷新本页再点下载。",
+        "action": "打开手机版"
+      },
+      "mobileUnsupported": {
+        "title": "请用 Android 手机下载",
+        "text": "当前设备的系统暂不支持直接安装 Android APK。可以先使用 soulmdo 手机版。",
+        "action": "打开手机版"
+      },
+      "desktop": {
+        "title": "请在 Android 手机上打开本页",
+        "text": "检测到你正在使用电脑浏览器。请用 Android 手机访问 soulmdo.com 下载 APK；也可以先打开手机版。",
+        "action": "打开手机版"
+      }
+    }
+  },
+  "services": {
+    "kicker": "BUILD TOGETHER · 软件开发与通讯方案",
+    "titleLine1": "从社交到通信，",
+    "titleLine2": "都可以一起做。",
+    "lede": "soulmdo.com 本身就是多端上线产品。我们也承接社交/交友、IM即时通信、生意通讯、商务通信、全球贸易通讯等软件的设计与开发，从原型、前后端到部署上线。",
+    "items": [
+      {
+        "tag": "SOCIAL / DATING",
+        "title": "社交 / 交友软件",
+        "text": "兴趣发现、动态广场、私信聊天、语音通话、会员与内容安全。"
+      },
+      {
+        "tag": "IM",
+        "title": "IM 即时通信",
+        "text": "单聊、群聊、图片文件、消息状态、离线通知与多端同步。"
+      },
+      {
+        "tag": "BUSINESS",
+        "title": "生意通讯 / 商务通信",
+        "text": "客户沟通、询盘跟进、团队协作、权限管理与业务消息通知。"
+      },
+      {
+        "tag": "GLOBAL TRADE",
+        "title": "全球贸易通讯",
+        "text": "跨语言、多时区、海外客户与供应商沟通，支持贸易场景的消息协同。"
+      }
+    ],
+    "note": "社交 · 交友 · IM 即时通信 · 生意通讯 · 全球贸易通讯，均可定制。",
+    "wechatLabel": "微信咨询",
+    "wechatId": "wxgsdc",
+    "linkLabel": "添加微信 wxgsdc"
+  }
+}
