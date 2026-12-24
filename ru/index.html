@@ -50,10 +50,10 @@
   <meta name="twitter:image" content="https://soulmdo.com/assets/og-cover.png">
   <meta name="twitter:image:alt" content="soulmdo.com: друзья по интересам и разработка ПО для коммуникаций">
   <link rel="stylesheet" href="/assets/fonts/fonts.css">
-  <link rel="stylesheet" href="/styles.css?v=20261224-i18n4">
-  <script src="/site-config.js?v=20261224-i18n4"></script>
+  <link rel="stylesheet" href="/styles.css?v=20261224-i18n5">
+  <script src="/site-config.js?v=20261224-i18n5"></script>
   <script id="siteI18n" type="application/json">{"detect":{"wechat":"Определено: встроенный браузер WeChat · Чтобы скачать APK, откройте страницу в системном браузере","ios":"Определено: iPhone / iPad · iOS не поддерживает установку APK напрямую","android":"Определено: телефон Android · APK можно скачать","androidModel":"Определено: телефон Android · {model} · APK можно скачать","harmony":"Определено: устройство HarmonyOS · APK для Android можно скачать, если система совместима","mobile":"Определено: мобильное устройство · Используйте мобильную версию","desktop":"Определено: браузер на компьютере · Чтобы скачать приложение, откройте эту страницу на телефоне Android"},"labels":{"downloadReady":"Скачать APK для Android","downloadPending":"Как скачать приложение","downloadStarted":"Загрузка APK для Android началась · Когда она завершится, откройте уведомления или список загрузок, чтобы продолжить установку","androidPhone":"Телефон Android","harmonyDevice":"Устройство HarmonyOS","openMobile":"Открыть мобильную версию","dismiss":"Понятно"},"dialogs":{"wechat":{"title":"Откройте страницу в браузере","text":"Встроенный браузер WeChat блокирует загрузку APK. Нажмите «…» в правом верхнем углу → «Открыть в браузере», а затем вернитесь на страницу и снова нажмите на кнопку загрузки. Можно и сразу открыть мобильную версию soulmdo.","action":"Открыть мобильную версию"},"iosAppStore":{"title":"Перейти в App Store","text":"Мы определили, что у вас iPhone / iPad. Установите soulmdo App из App Store.","action":"Перейти в App Store"},"iosNoApk":{"title":"На iPhone / iPad нельзя установить APK","text":"Мы определили, что вы используете устройство на iOS. iOS не позволяет устанавливать APK для Android, поэтому пока воспользуйтесь мобильной версией soulmdo. Когда версия для App Store выйдет, ссылка на неё появится здесь.","action":"Открыть мобильную версию"},"androidPending":{"title":"Установочный пакет для Android скоро появится","text":"Определено: {device}. Пакет сейчас собирается в облаке и загружается. Чуть позже обновите эту страницу и снова нажмите на кнопку загрузки.","action":"Открыть мобильную версию"},"mobileUnsupported":{"title":"Скачайте приложение на телефон Android","text":"Система этого устройства пока не поддерживает установку APK для Android напрямую. А пока можно пользоваться мобильной версией soulmdo.","action":"Открыть мобильную версию"},"desktop":{"title":"Откройте эту страницу на телефоне Android","text":"Мы заметили, что вы просматриваете сайт с компьютера. Чтобы скачать APK, откройте soulmdo.com на телефоне Android. А можно уже сейчас открыть мобильную версию.","action":"Открыть мобильную версию"}}}</script>
-  <script defer src="/main.js?v=20261224-i18n4"></script>
+  <script defer src="/main.js?v=20261224-i18n5"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -265,15 +265,22 @@
       <a href="#app">Приложение</a>
       <a href="#faq">Вопросы и ответы</a>
       <span class="language-picker">
-        <select class="language-select" data-language-select aria-label="Выбрать язык">
-          <option value="/" lang="en">English</option>
-          <option value="/zh/" lang="zh-CN">简体中文</option>
-          <option value="/fr/" lang="fr">Français</option>
-          <option value="/ru/" lang="ru" selected>Русский</option>
-          <option value="/es/" lang="es">Español</option>
-          <option value="/ar/" lang="ar">العربية</option>
-          <option value="/ja/" lang="ja">日本語</option>
-        </select>
+      <details class="language-menu" data-language-menu>
+        <summary class="language-trigger" aria-label="Выбрать язык: Русский">
+          <svg class="language-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3.4 3.7 3.4 14.3 0 18M12 3c-3.4 3.7-3.4 14.3 0 18"></path></svg>
+          <span class="language-current">Русский</span>
+          <svg class="language-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 5.75 4.5 4.5 4.5-4.5"></path></svg>
+        </summary>
+        <ul class="language-options" aria-label="Выбрать язык">
+          <li><a class="language-option" href="/" hreflang="en" lang="en" data-language-link><span>English</span><span class="language-code" aria-hidden="true">EN</span></a></li>
+          <li><a class="language-option" href="/zh/" hreflang="zh-CN" lang="zh-CN" data-language-link><span>简体中文</span><span class="language-code" aria-hidden="true">ZH</span></a></li>
+          <li><a class="language-option" href="/fr/" hreflang="fr" lang="fr" data-language-link><span>Français</span><span class="language-code" aria-hidden="true">FR</span></a></li>
+          <li><a class="language-option" href="/ru/" hreflang="ru" lang="ru" data-language-link aria-current="true"><span>Русский</span><span class="language-code" aria-hidden="true">RU</span></a></li>
+          <li><a class="language-option" href="/es/" hreflang="es" lang="es" data-language-link><span>Español</span><span class="language-code" aria-hidden="true">ES</span></a></li>
+          <li><a class="language-option" href="/ar/" hreflang="ar" lang="ar" data-language-link><span>العربية</span><span class="language-code" aria-hidden="true">AR</span></a></li>
+          <li><a class="language-option" href="/ja/" hreflang="ja" lang="ja" data-language-link><span>日本語</span><span class="language-code" aria-hidden="true">JA</span></a></li>
+        </ul>
+      </details>
       </span>
     </nav>
     <div class="header-tools">

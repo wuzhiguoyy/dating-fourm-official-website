@@ -50,10 +50,10 @@
   <meta name="twitter:image" content="https://soulmdo.com/assets/og-cover.png">
   <meta name="twitter:image:alt" content="soulmdo.com: amistad y software de comunicación a medida">
   <link rel="stylesheet" href="/assets/fonts/fonts.css">
-  <link rel="stylesheet" href="/styles.css?v=20261224-i18n4">
-  <script src="/site-config.js?v=20261224-i18n4"></script>
+  <link rel="stylesheet" href="/styles.css?v=20261224-i18n5">
+  <script src="/site-config.js?v=20261224-i18n5"></script>
   <script id="siteI18n" type="application/json">{"detect":{"wechat":"Detectado: navegador integrado de WeChat · Para descargar el APK, abre esta página en el navegador del sistema","ios":"Detectado: iPhone / iPad · iOS no puede instalar APK directamente","android":"Detectado: teléfono Android · APK disponible","androidModel":"Detectado: teléfono Android · {model} · APK disponible","harmony":"Detectado: dispositivo HarmonyOS · Si el sistema es compatible, puedes descargar el APK de Android","mobile":"Detectado: dispositivo móvil · Usa la versión móvil","desktop":"Detectado: navegador de computadora · Abre esta página en un teléfono Android para descargar"},"labels":{"downloadReady":"Descargar el APK de Android","downloadPending":"Ver cómo descargar la app","downloadStarted":"Descarga del APK de Android iniciada · Cuando termine, abre las notificaciones o la lista de descargas para continuar la instalación","androidPhone":"Teléfono Android","harmonyDevice":"Dispositivo HarmonyOS","openMobile":"Abrir la versión móvil","dismiss":"Entendido"},"dialogs":{"wechat":{"title":"Abre la página en el navegador","text":"El navegador integrado de WeChat bloquea la descarga de APK. Toca «…» en la esquina superior derecha → «Abrir en el navegador», luego vuelve y toca de nuevo «Descargar». También puedes abrir primero la versión móvil de soulmdo.","action":"Abrir la versión móvil"},"iosAppStore":{"title":"Ve a la App Store","text":"Detectamos un iPhone / iPad. Instala soulmdo App desde la App Store.","action":"Ir a la App Store"},"iosNoApk":{"title":"Los iPhone / iPad no pueden instalar APK","text":"Detectamos un dispositivo iOS. iOS no permite instalar APK de Android, así que, por ahora, usa la versión móvil de soulmdo. Cuando la versión de la App Store esté disponible, el enlace aparecerá aquí.","action":"Abrir la versión móvil"},"androidPending":{"title":"El APK de Android estará disponible pronto","text":"Dispositivo detectado: {device}. El paquete se está compilando y subiendo a la nube; actualiza esta página en unos minutos y vuelve a tocar «Descargar».","action":"Abrir la versión móvil"},"mobileUnsupported":{"title":"Usa un teléfono Android para descargar","text":"El sistema de este dispositivo no permite instalar APK de Android directamente. Mientras tanto, puedes usar la versión móvil de soulmdo.","action":"Abrir la versión móvil"},"desktop":{"title":"Abre esta página en un teléfono Android","text":"Estás en un navegador de computadora. Visita soulmdo.com desde un teléfono Android para descargar el APK; también puedes abrir la versión móvil.","action":"Abrir la versión móvil"}}}</script>
-  <script defer src="/main.js?v=20261224-i18n4"></script>
+  <script defer src="/main.js?v=20261224-i18n5"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -265,15 +265,22 @@
       <a href="#app">App</a>
       <a href="#faq">Preguntas frecuentes</a>
       <span class="language-picker">
-        <select class="language-select" data-language-select aria-label="Elegir idioma">
-          <option value="/" lang="en">English</option>
-          <option value="/zh/" lang="zh-CN">简体中文</option>
-          <option value="/fr/" lang="fr">Français</option>
-          <option value="/ru/" lang="ru">Русский</option>
-          <option value="/es/" lang="es" selected>Español</option>
-          <option value="/ar/" lang="ar">العربية</option>
-          <option value="/ja/" lang="ja">日本語</option>
-        </select>
+      <details class="language-menu" data-language-menu>
+        <summary class="language-trigger" aria-label="Elegir idioma: Español">
+          <svg class="language-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3.4 3.7 3.4 14.3 0 18M12 3c-3.4 3.7-3.4 14.3 0 18"></path></svg>
+          <span class="language-current">Español</span>
+          <svg class="language-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 5.75 4.5 4.5 4.5-4.5"></path></svg>
+        </summary>
+        <ul class="language-options" aria-label="Elegir idioma">
+          <li><a class="language-option" href="/" hreflang="en" lang="en" data-language-link><span>English</span><span class="language-code" aria-hidden="true">EN</span></a></li>
+          <li><a class="language-option" href="/zh/" hreflang="zh-CN" lang="zh-CN" data-language-link><span>简体中文</span><span class="language-code" aria-hidden="true">ZH</span></a></li>
+          <li><a class="language-option" href="/fr/" hreflang="fr" lang="fr" data-language-link><span>Français</span><span class="language-code" aria-hidden="true">FR</span></a></li>
+          <li><a class="language-option" href="/ru/" hreflang="ru" lang="ru" data-language-link><span>Русский</span><span class="language-code" aria-hidden="true">RU</span></a></li>
+          <li><a class="language-option" href="/es/" hreflang="es" lang="es" data-language-link aria-current="true"><span>Español</span><span class="language-code" aria-hidden="true">ES</span></a></li>
+          <li><a class="language-option" href="/ar/" hreflang="ar" lang="ar" data-language-link><span>العربية</span><span class="language-code" aria-hidden="true">AR</span></a></li>
+          <li><a class="language-option" href="/ja/" hreflang="ja" lang="ja" data-language-link><span>日本語</span><span class="language-code" aria-hidden="true">JA</span></a></li>
+        </ul>
+      </details>
       </span>
     </nav>
     <div class="header-tools">

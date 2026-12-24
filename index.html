@@ -50,10 +50,10 @@
   <meta name="twitter:image" content="https://soulmdo.com/assets/og-cover.png">
   <meta name="twitter:image:alt" content="soulmdo — interest-based dating and friendship app. Hear your frequency, draw closer.">
   <link rel="stylesheet" href="/assets/fonts/fonts.css">
-  <link rel="stylesheet" href="/styles.css?v=20261224-i18n4">
-  <script src="/site-config.js?v=20261224-i18n4"></script>
+  <link rel="stylesheet" href="/styles.css?v=20261224-i18n5">
+  <script src="/site-config.js?v=20261224-i18n5"></script>
   <script id="siteI18n" type="application/json">{"detect":{"wechat":"Detected: in-app WeChat browser · Open in your browser to download the APK","ios":"Detected: iPhone / iPad · iOS can’t install APKs directly","android":"Detected: Android phone · APK available","androidModel":"Detected: Android phone · {model} · APK available","harmony":"Detected: HarmonyOS device · Android APK may be available if compatible","mobile":"Detected: mobile device · Use the mobile site","desktop":"Detected: desktop browser · Open this page on an Android phone to download"},"labels":{"downloadReady":"Download Android APK","downloadPending":"See app download options","downloadStarted":"Android APK download started · When it’s done, open your notifications or downloads to continue installing","androidPhone":"Android phone","harmonyDevice":"HarmonyOS device","openMobile":"Open mobile site","dismiss":"Got it"},"dialogs":{"wechat":{"title":"Open in your browser","text":"WeChat’s in-app browser blocks APK downloads. Tap “…” in the top-right corner → “Open in Browser”, then come back and tap download again. You can also open the soulmdo mobile site first.","action":"Open mobile site"},"iosAppStore":{"title":"Go to the App Store","text":"We detected an iPhone / iPad. Install the soulmdo app from the App Store.","action":"Go to the App Store"},"iosNoApk":{"title":"iPhone / iPad can’t install APKs","text":"We detected an iOS device. iOS doesn’t allow Android APK installation, so please use the soulmdo mobile site for now. Once the App Store version is available, its link will appear here.","action":"Open mobile site"},"androidPending":{"title":"Android APK coming soon","text":"Detected: {device}. The package is being built and uploaded. Refresh this page in a bit and tap download again.","action":"Open mobile site"},"mobileUnsupported":{"title":"Use an Android phone to download","text":"This device’s system can’t install Android APKs directly. You can use the soulmdo mobile site in the meantime.","action":"Open mobile site"},"desktop":{"title":"Open this page on an Android phone","text":"You’re on a desktop browser. Visit soulmdo.com on an Android phone to download the APK—or open the mobile site now.","action":"Open mobile site"}}}</script>
-  <script defer src="/main.js?v=20261224-i18n4"></script>
+  <script defer src="/main.js?v=20261224-i18n5"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -265,15 +265,22 @@
       <a href="#app">App</a>
       <a href="#faq">FAQ</a>
       <span class="language-picker">
-        <select class="language-select" data-language-select aria-label="Choose language">
-          <option value="/" lang="en" selected>English</option>
-          <option value="/zh/" lang="zh-CN">简体中文</option>
-          <option value="/fr/" lang="fr">Français</option>
-          <option value="/ru/" lang="ru">Русский</option>
-          <option value="/es/" lang="es">Español</option>
-          <option value="/ar/" lang="ar">العربية</option>
-          <option value="/ja/" lang="ja">日本語</option>
-        </select>
+      <details class="language-menu" data-language-menu>
+        <summary class="language-trigger" aria-label="Choose language: English">
+          <svg class="language-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3.4 3.7 3.4 14.3 0 18M12 3c-3.4 3.7-3.4 14.3 0 18"></path></svg>
+          <span class="language-current">English</span>
+          <svg class="language-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 5.75 4.5 4.5 4.5-4.5"></path></svg>
+        </summary>
+        <ul class="language-options" aria-label="Choose language">
+          <li><a class="language-option" href="/" hreflang="en" lang="en" data-language-link aria-current="true"><span>English</span><span class="language-code" aria-hidden="true">EN</span></a></li>
+          <li><a class="language-option" href="/zh/" hreflang="zh-CN" lang="zh-CN" data-language-link><span>简体中文</span><span class="language-code" aria-hidden="true">ZH</span></a></li>
+          <li><a class="language-option" href="/fr/" hreflang="fr" lang="fr" data-language-link><span>Français</span><span class="language-code" aria-hidden="true">FR</span></a></li>
+          <li><a class="language-option" href="/ru/" hreflang="ru" lang="ru" data-language-link><span>Русский</span><span class="language-code" aria-hidden="true">RU</span></a></li>
+          <li><a class="language-option" href="/es/" hreflang="es" lang="es" data-language-link><span>Español</span><span class="language-code" aria-hidden="true">ES</span></a></li>
+          <li><a class="language-option" href="/ar/" hreflang="ar" lang="ar" data-language-link><span>العربية</span><span class="language-code" aria-hidden="true">AR</span></a></li>
+          <li><a class="language-option" href="/ja/" hreflang="ja" lang="ja" data-language-link><span>日本語</span><span class="language-code" aria-hidden="true">JA</span></a></li>
+        </ul>
+      </details>
       </span>
     </nav>
     <div class="header-tools">

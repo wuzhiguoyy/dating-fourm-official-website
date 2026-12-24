@@ -73,25 +73,34 @@ for (const locale of config.locales) {
   check(Boolean(navMatch), `${where} missing main navigation`);
   if (navMatch) {
     check(navMatch[1].includes('href="#faq"'), `${where} main navigation is missing the FAQ link`);
-    check(navMatch[1].includes('data-language-select'), `${where} language picker is not inside main navigation`);
-    check(navMatch[1].indexOf('href="#faq"') < navMatch[1].indexOf('data-language-select'), `${where} language picker should come after the FAQ nav link`);
+    check(navMatch[1].includes('data-language-menu'), `${where} language picker is not inside main navigation`);
+    check(navMatch[1].indexOf('href="#faq"') < navMatch[1].indexOf('data-language-menu'), `${where} language picker should come after the FAQ nav link`);
   }
 
-  const selectMatch = html.match(/<select class="language-select" data-language-select aria-label="([^"]*)">([\s\S]*?)<\/select>/);
-  check(Boolean(selectMatch), `${where} missing language dropdown`);
-  if (selectMatch) {
-    check(selectMatch[1] === escapeHtml(copy.a11y.language), `${where} language dropdown aria-label is wrong`);
-    const options = [...selectMatch[2].matchAll(/<option value="([^"]+)" lang="([^"]+)"( selected)?>([^<]+)<\/option>/g)];
+  const pickerMatch = html.match(/<details class="language-menu" data-language-menu>([\s\S]*?)<\/details>/);
+  check(Boolean(pickerMatch), `${where} missing custom language menu`);
+  if (pickerMatch) {
+    const trigger = pickerMatch[1].match(/<summary class="language-trigger" aria-label="([^"]*)">([\s\S]*?)<\/summary>/);
+    check(Boolean(trigger), `${where} missing language trigger`);
+    if (trigger) {
+      check(trigger[1] === escapeHtml(`${copy.a11y.language}: ${locale.nativeName}`), `${where} language trigger aria-label is wrong`);
+      check(trigger[2].includes(`<span class="language-current">${escapeHtml(locale.nativeName)}</span>`), `${where} language trigger label is wrong`);
+    }
+    const options = [...pickerMatch[1].matchAll(/<a class="language-option" href="([^"]+)" hreflang="([^"]+)" lang="([^"]+)" data-language-link( aria-current="true")?><span>([^<]+)<\/span><span class="language-code" aria-hidden="true">([^<]+)<\/span><\/a>/g)];
     check(options.length === config.locales.length, `${where} language dropdown should have ${config.locales.length} options`);
-    const selected = options.filter((option) => option[3]);
-    check(selected.length === 1, `${where} language dropdown should have exactly one selected option`);
-    check(selected.length === 1 && selected[0][2] === locale.code, `${where} selected language option is wrong`);
+    const selected = options.filter((option) => option[4]);
+    check(selected.length === 1, `${where} language dropdown should have exactly one current option`);
+    check(selected.length === 1 && selected[0][3] === locale.code, `${where} current language option is wrong`);
     for (const target of config.locales) {
-      const option = options.find((item) => item[2] === target.code);
+      const option = options.find((item) => item[3] === target.code);
       check(Boolean(option), `${where} language dropdown is missing ${target.code}`);
       if (!option) continue;
-      check(option[1] === target.path, `${where} language dropdown value for ${target.code} is wrong`);
-      check(option[4] === target.nativeName, `${where} language dropdown native name for ${target.code} is wrong`);
+      check(option[1] === target.path, `${where} language link for ${target.code} is wrong`);
+      check(option[2] === target.hreflang, `${where} language hreflang for ${target.code} is wrong`);
+      check(option[3] === target.code, `${where} language link lang for ${target.code} is wrong`);
+      check(Boolean(option[4]) === (target.code === locale.code), `${where} aria-current is wrong for ${target.code}`);
+      check(option[5] === target.nativeName, `${where} language native name for ${target.code} is wrong`);
+      check(option[6] === target.shortLabel, `${where} language code for ${target.code} is wrong`);
     }
   }
 
@@ -101,7 +110,7 @@ for (const locale of config.locales) {
   }
 
   // The language dropdown intentionally lists every language in its native script.
-  const htmlWithoutLanguageMenu = selectMatch ? html.replace(selectMatch[0], '') : html;
+  const htmlWithoutLanguageMenu = pickerMatch ? html.replace(pickerMatch[0], '') : html;
   if (locale.code !== 'ja' && locale.code !== 'zh-CN') {
     check(!/[\u3400-\u9fff]/u.test(htmlWithoutLanguageMenu), `${where} found leftover CJK characters in the generated page`);
   }

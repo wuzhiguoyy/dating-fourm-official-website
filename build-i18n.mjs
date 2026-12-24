@@ -156,15 +156,23 @@ function buildOgLocales(currentLocale) {
 }
 
 function buildLanguagePicker(currentLocale) {
+  const labels = messagesByLocale.get(currentLocale.code).a11y;
   const options = config.locales.map((locale) => {
-    const current = locale.code === currentLocale.code ? ' selected' : '';
-    return `          <option value="${escapeHtml(locale.path)}" lang="${escapeHtml(locale.code)}"${current}>${escapeHtml(locale.nativeName)}</option>`;
-  });
+    const current = locale.code === currentLocale.code ? ' aria-current="true"' : '';
+    return `<li><a class="language-option" href="${escapeHtml(locale.path)}" hreflang="${escapeHtml(locale.hreflang)}" lang="${escapeHtml(locale.code)}" data-language-link${current}><span>${escapeHtml(locale.nativeName)}</span><span class="language-code" aria-hidden="true">${escapeHtml(locale.shortLabel)}</span></a></li>`;
+  }).join('\n          ');
   return [
     '<span class="language-picker">',
-    `        <select class="language-select" data-language-select aria-label="${escapeHtml(messagesByLocale.get(currentLocale.code).a11y.language)}">`,
-    ...options,
-    '        </select>',
+    '      <details class="language-menu" data-language-menu>',
+    `        <summary class="language-trigger" aria-label="${escapeHtml(labels.language)}: ${escapeHtml(currentLocale.nativeName)}">`,
+    '          <svg class="language-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3.4 3.7 3.4 14.3 0 18M12 3c-3.4 3.7-3.4 14.3 0 18"></path></svg>',
+    `          <span class="language-current">${escapeHtml(currentLocale.nativeName)}</span>`,
+    '          <svg class="language-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 5.75 4.5 4.5 4.5-4.5"></path></svg>',
+    '        </summary>',
+    `        <ul class="language-options" aria-label="${escapeHtml(labels.language)}">`,
+    `          ${options}`,
+    '        </ul>',
+    '      </details>',
     '      </span>'
   ].join('\n');
 }

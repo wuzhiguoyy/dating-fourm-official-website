@@ -14,7 +14,8 @@
   var appDialogTitle = document.getElementById('appDialogTitle');
   var appDialogText = document.getElementById('appDialogText');
   var appDialogAction = document.getElementById('appDialogAction');
-  var languageSelects = document.querySelectorAll('[data-language-select]');
+  var languageMenus = document.querySelectorAll('[data-language-menu]');
+  var languageLinks = document.querySelectorAll('[data-language-link]');
   var device = detectDevice();
 
   var i18nNode = document.getElementById('siteI18n');
@@ -218,14 +219,42 @@
     if (event.key === 'Escape') {
       closeQr();
       closeAppDialog();
+      languageMenus.forEach(function (menu) {
+        if (menu.open) {
+          menu.open = false;
+          var trigger = menu.querySelector('summary');
+          if (trigger) trigger.focus();
+        }
+      });
     }
   });
 
-  languageSelects.forEach(function (select) {
-    select.addEventListener('change', function () {
-      if (!select.value) return;
-      var languageTarget = new URL(select.value, window.location.href);
+  languageMenus.forEach(function (menu) {
+    menu.addEventListener('toggle', function () {
+      if (!menu.open) return;
+      languageMenus.forEach(function (other) {
+        if (other !== menu) other.open = false;
+      });
+    });
+  });
+
+  document.addEventListener('click', function (event) {
+    languageMenus.forEach(function (menu) {
+      if (menu.open && !menu.contains(event.target)) menu.open = false;
+    });
+  });
+
+  languageLinks.forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      var languageTarget = new URL(link.href, window.location.href);
+      languageTarget.search = window.location.search;
       languageTarget.hash = window.location.hash;
+      event.preventDefault();
+      if (languageTarget.href === window.location.href) {
+        var languageMenu = link.closest('[data-language-menu]');
+        if (languageMenu) languageMenu.open = false;
+        return;
+      }
       window.location.href = languageTarget.href;
     });
   });

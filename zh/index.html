@@ -50,10 +50,10 @@
   <meta name="twitter:image" content="https://soulmdo.com/assets/og-cover.png">
   <meta name="twitter:image:alt" content="soulmdo.com 同频交友与通信软件定制">
   <link rel="stylesheet" href="/assets/fonts/fonts.css">
-  <link rel="stylesheet" href="/styles.css?v=20261224-i18n4">
-  <script src="/site-config.js?v=20261224-i18n4"></script>
+  <link rel="stylesheet" href="/styles.css?v=20261224-i18n5">
+  <script src="/site-config.js?v=20261224-i18n5"></script>
   <script id="siteI18n" type="application/json">{"detect":{"wechat":"已识别：微信内置浏览器 · 下载 APK 需在系统浏览器中打开","ios":"已识别：iPhone / iPad · iOS 不能直接安装 APK","android":"已识别：Android 手机 · 可下载 APK","androidModel":"已识别：Android 手机 · {model} · 可下载 APK","harmony":"已识别：HarmonyOS 设备 · 系统兼容时可下载 Android APK","mobile":"已识别：移动设备 · 使用手机版","desktop":"已识别：电脑浏览器 · 请用 Android 手机打开本页下载"},"labels":{"downloadReady":"下载 Android 安装包","downloadPending":"查看 App 下载方式","downloadStarted":"已开始下载 Android 安装包 · 下载完成后请打开通知或下载列表继续安装","androidPhone":"Android 手机","harmonyDevice":"HarmonyOS 设备","openMobile":"打开手机版","dismiss":"知道了"},"dialogs":{"wechat":{"title":"请在浏览器中打开","text":"微信内置浏览器会拦截 APK 下载。请点击右上角「…」→「在浏览器打开」，再回来点下载。也可以先打开 soulmdo 手机版。","action":"打开手机版"},"iosAppStore":{"title":"前往 App Store","text":"已识别到 iPhone / iPad。请从 App Store 安装 soulmdo App。","action":"前往 App Store"},"iosNoApk":{"title":"iPhone / iPad 不能安装 APK","text":"已识别到 iOS 设备。iOS 不允许安装 Android APK，请先使用 soulmdo 手机版；App Store 版本上架后会在这里更新入口。","action":"打开手机版"},"androidPending":{"title":"Android 安装包即将开放","text":"已识别到 {device}。安装包正在云打包/上传，稍后刷新本页再点下载。","action":"打开手机版"},"mobileUnsupported":{"title":"请用 Android 手机下载","text":"当前设备的系统暂不支持直接安装 Android APK。可以先使用 soulmdo 手机版。","action":"打开手机版"},"desktop":{"title":"请在 Android 手机上打开本页","text":"检测到你正在使用电脑浏览器。请用 Android 手机访问 soulmdo.com 下载 APK；也可以先打开手机版。","action":"打开手机版"}}}</script>
-  <script defer src="/main.js?v=20261224-i18n4"></script>
+  <script defer src="/main.js?v=20261224-i18n5"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -265,15 +265,22 @@
       <a href="#app">App</a>
       <a href="#faq">常见问题</a>
       <span class="language-picker">
-        <select class="language-select" data-language-select aria-label="选择语言">
-          <option value="/" lang="en">English</option>
-          <option value="/zh/" lang="zh-CN" selected>简体中文</option>
-          <option value="/fr/" lang="fr">Français</option>
-          <option value="/ru/" lang="ru">Русский</option>
-          <option value="/es/" lang="es">Español</option>
-          <option value="/ar/" lang="ar">العربية</option>
-          <option value="/ja/" lang="ja">日本語</option>
-        </select>
+      <details class="language-menu" data-language-menu>
+        <summary class="language-trigger" aria-label="选择语言: 简体中文">
+          <svg class="language-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3.4 3.7 3.4 14.3 0 18M12 3c-3.4 3.7-3.4 14.3 0 18"></path></svg>
+          <span class="language-current">简体中文</span>
+          <svg class="language-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 5.75 4.5 4.5 4.5-4.5"></path></svg>
+        </summary>
+        <ul class="language-options" aria-label="选择语言">
+          <li><a class="language-option" href="/" hreflang="en" lang="en" data-language-link><span>English</span><span class="language-code" aria-hidden="true">EN</span></a></li>
+          <li><a class="language-option" href="/zh/" hreflang="zh-CN" lang="zh-CN" data-language-link aria-current="true"><span>简体中文</span><span class="language-code" aria-hidden="true">ZH</span></a></li>
+          <li><a class="language-option" href="/fr/" hreflang="fr" lang="fr" data-language-link><span>Français</span><span class="language-code" aria-hidden="true">FR</span></a></li>
+          <li><a class="language-option" href="/ru/" hreflang="ru" lang="ru" data-language-link><span>Русский</span><span class="language-code" aria-hidden="true">RU</span></a></li>
+          <li><a class="language-option" href="/es/" hreflang="es" lang="es" data-language-link><span>Español</span><span class="language-code" aria-hidden="true">ES</span></a></li>
+          <li><a class="language-option" href="/ar/" hreflang="ar" lang="ar" data-language-link><span>العربية</span><span class="language-code" aria-hidden="true">AR</span></a></li>
+          <li><a class="language-option" href="/ja/" hreflang="ja" lang="ja" data-language-link><span>日本語</span><span class="language-code" aria-hidden="true">JA</span></a></li>
+        </ul>
+      </details>
       </span>
     </nav>
     <div class="header-tools">
