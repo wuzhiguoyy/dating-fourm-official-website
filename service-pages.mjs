@@ -205,16 +205,21 @@ function brand() {
   return `<a class="brand" href="/" aria-label="soulmdo.com home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="brand-name">soulmdo.com<small>GLOBAL FRIENDSHIP</small></span></a>`;
 }
 
+function routeSwitchLinks() {
+  return `<a class="route-switch" data-route-switch="mainland" href="https://cf.soulmdo.com/" hidden aria-label="Mainland China accelerated site"><span class="route-switch-full">Mainland China accelerated site</span><span class="route-switch-short">CN</span> <span aria-hidden="true">↗</span></a><a class="route-switch" data-route-switch="global" href="https://soulmdo.com/" hidden aria-label="Global site"><span class="route-switch-full">Global site</span><span class="route-switch-short">Global</span> <span aria-hidden="true">↗</span></a>`;
+}
+
 function header() {
   return `<header class="landing-header">
   ${brand()}
   <nav class="landing-nav" aria-label="Primary navigation">
     <a href="/">Home</a>
-    <a href="/#services">Services</a>
+    <a href="/services/">Services</a>
     <a href="/#faq">FAQ</a>
     <a href="https://github.com/wuzhiguoyy/dating-fourm-official-website" target="_blank" rel="noopener">GitHub ↗</a>
   </nav>
-  <a class="landing-contact" href="/#services">WeChat: wxgsdc</a>
+  ${routeSwitchLinks()}
+  <a class="landing-contact" href="#contact">WeChat: wxgsdc</a>
 </header>`;
 }
 
@@ -222,7 +227,7 @@ function footer() {
   return `<footer class="site-footer landing-footer">
   ${brand()}
   <p>Get to know kindred people, slowly, through words and voice. Build a social product people love.</p>
-  <div class="footer-links"><a href="/">Home</a><a href="/#services">Services</a><a href="/#faq">FAQ</a><a href="/zh/">中文</a><a href="https://github.com/wuzhiguoyy/dating-fourm-official-website" target="_blank" rel="noopener">GitHub ↗</a></div>
+  <div class="footer-links"><a href="/">Home</a><a href="/services/">Services</a><a href="/#faq">FAQ</a><a href="/zh/">中文</a><a href="https://github.com/wuzhiguoyy/dating-fourm-official-website" target="_blank" rel="noopener">GitHub ↗</a></div>
   <small>© <span>2026</span> soulmdo.com</small>
 </footer>`;
 }
@@ -235,13 +240,13 @@ function hero(config, content, isHub) {
   <p class="landing-eyebrow">${escapeHtml(content.eyebrow)}</p>
   <h1>${escapeHtml(content.headline)}</h1>
   <p class="landing-lede">${escapeHtml(content.lede)}</p>
-  <div class="landing-actions"><a class="btn btn-primary" href="/#services">Start a project <span aria-hidden="true">↗</span></a><a class="btn btn-text" href="https://github.com/wuzhiguoyy/dating-fourm-app" target="_blank" rel="noopener">See open-source code ↗</a></div>
+  <div class="landing-actions"><a class="btn btn-primary" href="#contact">Start a project <span aria-hidden="true">↗</span></a><a class="btn btn-text" href="https://github.com/wuzhiguoyy/dating-fourm-app" target="_blank" rel="noopener">See open-source code ↗</a></div>
   ${highlights}
 </section>`;
 }
 
 function cta(config, content) {
-  return `<section class="landing-cta">
+  return `<section class="landing-cta" id="contact">
   <div><p class="landing-eyebrow">LET’S BUILD SOMETHING USEFUL</p><h2>${escapeHtml(content.ctaTitle)}</h2><p>${escapeHtml(content.ctaText)}</p></div>
   <div class="landing-cta-contact"><span>WECHAT</span><strong>wxgsdc</strong><small>Mention what you want to build.</small></div>
 </section>`;
@@ -263,6 +268,8 @@ function wrapPage(config, { title, description, canonical, schema, content, body
     ${cta(config, content)}
   </main>
   ${footer()}
+  <script src="/site-config.js?v=${escapeHtml(config.assetVersion)}"></script>
+  <script defer src="/main.js?v=${escapeHtml(config.assetVersion)}"></script>
 </body>
 </html>
 `;

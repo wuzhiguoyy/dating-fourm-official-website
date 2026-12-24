@@ -92,7 +92,7 @@ http.createServer((req, res) => {
   if (pathname === '/robots.txt') return sendRobots(res);
   if (pathname === '/sitemap.xml') return sendSitemap(res);
   if (pathname.startsWith('/screens/')) return sendFile(res, screenRoot, pathname.slice('/screens'.length));
-  if (pathname === '/assets/qr-h5.svg') return sendFile(res, root, pathname);
+  if (pathname === '/assets/qr-h5.svg' || pathname === '/assets/qr-h5-cn.svg') return sendFile(res, root, pathname);
   if (pathname.startsWith('/assets/')) return sendFile(res, productAssetRoot, pathname.slice('/assets'.length));
   if (legacyLocalePaths.has(pathname)) return sendRedirect(res, '/' + url.search);
   for (const locale of locales) {

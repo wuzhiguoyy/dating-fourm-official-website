@@ -469,3 +469,27 @@ html[lang="ja"] .quiet-poster p { line-height: 1.5; }
   .services-contact { align-items: flex-start; flex-direction: column; gap: 12px; padding: 23px 24px; }
   .services-note { text-align: start; }
 }
+
+/* Two regional routes: global (Singapore) and mainland China (Cloudflare). */
+.route-switch { display: inline-flex; align-items: center; gap: 5px; flex: none; min-height: 37px; padding: 8px 12px; border: 1px solid rgba(23, 61, 53, .15); border-radius: 999px; background: rgba(255, 253, 247, .52); color: #2d5146; font-family: var(--latin); font-size: 12px; font-weight: 700; line-height: 1; white-space: nowrap; text-decoration: none; transition: border-color .2s, background .2s, color .2s; }
+.route-switch[hidden] { display: none !important; }
+.route-switch:hover { border-color: rgba(23, 61, 53, .35); background: rgba(255, 253, 247, .94); color: var(--forest); }
+.route-switch:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
+.route-switch-short { display: none; }
+.site-nav > a.route-switch { display: inline-flex; padding: 8px 12px; }
+.site-nav > a.route-switch::after { display: none; }
+@media (max-width: 1360px) {
+  .route-switch { min-height: 35px; padding: 8px 10px; font-size: 11.5px; }
+  .route-switch-full { display: none; }
+  .route-switch-short { display: inline; }
+}
+@media (max-width: 600px) {
+  .site-header { gap: 4px; padding-inline: 10px; }
+  .brand { gap: 8px; }
+  .brand-name { font-size: 18px; }
+  .route-switch { padding: 7px 9px; font-size: 11px; }
+  .route-switch > span[aria-hidden="true"] { display: none; }
+}
+@media (max-width: 380px) {
+  .brand-name { display: none; }
+}

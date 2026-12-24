@@ -77,6 +77,19 @@ for (const locale of config.locales) {
     check(navMatch[1].indexOf('href="#faq"') < navMatch[1].indexOf('data-language-menu'), `${where} language picker should come after the FAQ nav link`);
   }
 
+  const routeLinks = [...html.matchAll(/<a class="route-switch" data-route-switch="(mainland|global)" href="([^"]+)" hidden aria-label="([^"]*)"><span class="route-switch-full">([^<]+)<\/span><span class="route-switch-short">([^<]+)<\/span>/g)];
+  check(routeLinks.length === 2, `${where} missing regional route switch links`);
+  for (const [name, field] of [['mainland', 'mainland'], ['global', 'global']]) {
+    const link = routeLinks.find((item) => item[1] === name);
+    check(Boolean(link), `${where} missing ${name} route switch link`);
+    if (!link) continue;
+    const shortField = field + 'Short';
+    check(link[2] === (name === 'mainland' ? 'https://cf.soulmdo.com/' : 'https://soulmdo.com/'), `${where} ${name} route switch href is wrong`);
+    check(link[3] === escapeHtml(copy.routeSwitch[field]), `${where} ${name} route switch aria-label is wrong`);
+    check(link[4] === escapeHtml(copy.routeSwitch[field]), `${where} ${name} route switch label is wrong`);
+    check(link[5] === escapeHtml(copy.routeSwitch[shortField]), `${where} ${name} route switch short label is wrong`);
+  }
+
   const pickerMatch = html.match(/<details class="language-menu" data-language-menu>([\s\S]*?)<\/details>/);
   check(Boolean(pickerMatch), `${where} missing custom language menu`);
   if (pickerMatch) {
@@ -195,6 +208,9 @@ for (const page of servicePageData.pages) {
   const htmlWithoutLanguageLink = html.replace(/<a href="\/zh\/"[^>]*>中文<\/a>/g, '');
   check(!/[\u3400-\u9fff]/u.test(htmlWithoutLanguageLink), `${where} contains Chinese characters outside the language link`);
   check(!/\{\{\s*[a-zA-Z0-9_.-]+\s*\}\}/.test(html), `${where} unresolved template token`);
+  check(html.includes('data-route-switch="mainland"') && html.includes('data-route-switch="global"'), `${where} missing regional route switch links`);
+  check(html.includes('/site-config.js?v=') && html.includes('/main.js?v='), `${where} missing regional routing script`);
+  check(!html.includes('href="/#services"'), `${where} still links to the removed homepage services section`);
   check(html.includes('href="/services/"'), `${where} missing hub link`);
   const otherServices = servicePageData.pages.filter((item) => item.slug !== page.slug);
   for (const other of otherServices) {

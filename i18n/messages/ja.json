@@ -301,5 +301,11 @@
     "wechatLabel": "WeChat",
     "wechatId": "wxgsdc",
     "linkLabel": "WeChat wxgsdc を追加"
+  },
+  "routeSwitch": {
+    "mainland": "中国大陸向け高速サイト",
+    "global": "国際サイト",
+    "mainlandShort": "中国",
+    "globalShort": "国際"
   }
 }

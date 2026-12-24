@@ -301,5 +301,11 @@
     "wechatLabel": "微信咨询",
     "wechatId": "wxgsdc",
     "linkLabel": "添加微信 wxgsdc"
+  },
+  "routeSwitch": {
+    "mainland": "中国大陆加速线路",
+    "global": "国际线路",
+    "mainlandShort": "大陆加速",
+    "globalShort": "国际"
   }
 }

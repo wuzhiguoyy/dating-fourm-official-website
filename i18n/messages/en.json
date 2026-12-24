@@ -301,5 +301,11 @@
     "wechatLabel": "WeChat",
     "wechatId": "wxgsdc",
     "linkLabel": "Add WeChat wxgsdc"
+  },
+  "routeSwitch": {
+    "mainland": "Mainland China accelerated site",
+    "global": "Global site",
+    "mainlandShort": "CN",
+    "globalShort": "Global"
   }
 }

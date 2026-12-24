@@ -1,7 +1,13 @@
 (function () {
   'use strict';
 
-  var config = window.SOULMDO_SITE_CONFIG || {};
+  var siteConfig = window.SOULMDO_SITE_CONFIG || {};
+  var routeSwitchConfig = siteConfig.routeSwitch || {};
+  var isMainlandRoute = location.hostname === (routeSwitchConfig.mainlandHost || 'cf.soulmdo.com');
+  var config = siteConfig.routes
+    ? (isMainlandRoute ? siteConfig.routes.mainland : siteConfig.routes.global)
+    : siteConfig;
+  if (!config) config = {};
   var host = location.hostname || '192.168.0.101';
   var protocol = location.protocol === 'https:' ? 'https://' : 'http://';
   var pcUrl = config.pcUrl || (protocol + host + ':8386/');
@@ -16,7 +22,9 @@
   var appDialogAction = document.getElementById('appDialogAction');
   var languageMenus = document.querySelectorAll('[data-language-menu]');
   var languageLinks = document.querySelectorAll('[data-language-link]');
+  var routeSwitchLinks = document.querySelectorAll('[data-route-switch]');
   var device = detectDevice();
+  document.documentElement.setAttribute('data-site-route', isMainlandRoute ? 'mainland' : 'global');
 
   var i18nNode = document.getElementById('siteI18n');
   var i18n = {};
@@ -176,6 +184,27 @@
     return window.matchMedia('(max-width: 760px), (pointer: coarse)').matches;
   }
 
+  function syncRouteSwitch() {
+    routeSwitchLinks.forEach(function (link) {
+      var targetMainland = link.getAttribute('data-route-switch') === 'mainland';
+      if (targetMainland === isMainlandRoute) {
+        link.hidden = true;
+        return;
+      }
+      var origin = targetMainland ? routeSwitchConfig.mainlandOrigin : routeSwitchConfig.globalOrigin;
+      if (!origin) {
+        link.hidden = true;
+        return;
+      }
+      var target = new URL(origin);
+      target.pathname = location.pathname;
+      target.search = location.search;
+      target.hash = location.hash;
+      link.href = target.href;
+      link.hidden = false;
+    });
+  }
+
   function syncQr() {
     if (openH5Link) openH5Link.href = h5Url;
     if (qrUrl) qrUrl.textContent = h5Url;
@@ -261,6 +290,7 @@
 
   var year = document.getElementById('copyrightYear');
   if (year) year.textContent = String(new Date().getFullYear());
+  syncRouteSwitch();
   syncQr();
   syncAppDownload();
   window.SOULMDO_APP = { device: device, detectDevice: detectDevice, handleDownload: handleAppDownload };

@@ -50,10 +50,10 @@
   <meta name="twitter:image" content="https://soulmdo.com/assets/og-cover.png">
   <meta name="twitter:image:alt" content="soulmdo.com: صداقات وتطوير برمجيات اتصالات حسب الطلب">
   <link rel="stylesheet" href="/assets/fonts/fonts.css">
-  <link rel="stylesheet" href="/styles.css?v=20261224-i18n5">
-  <script src="/site-config.js?v=20261224-i18n5"></script>
+  <link rel="stylesheet" href="/styles.css?v=20261224-route1">
+  <script src="/site-config.js?v=20261224-route1"></script>
   <script id="siteI18n" type="application/json">{"detect":{"wechat":"تم التعرّف: متصفح WeChat المدمج · افتح الصفحة في متصفح نظامك لتنزيل APK","ios":"تم التعرّف: iPhone / iPad · لا يستطيع iOS تثبيت APK مباشرة","android":"تم التعرّف: هاتف Android · يمكن تنزيل APK","androidModel":"تم التعرّف: هاتف Android · {model} · يمكن تنزيل APK","harmony":"تم التعرّف: جهاز HarmonyOS · يمكن تنزيل APK الخاص بـ Android عند توافق النظام","mobile":"تم التعرّف: جهاز محمول · استخدم نسخة الجوال","desktop":"تم التعرّف: متصفح حاسوب · افتح هذه الصفحة على هاتف Android للتنزيل"},"labels":{"downloadReady":"تنزيل حزمة Android","downloadPending":"عرض طرق تنزيل التطبيق","downloadStarted":"بدأ تنزيل حزمة Android · بعد اكتمال التنزيل، افتح الإشعارات أو قائمة التنزيلات لمتابعة التثبيت","androidPhone":"هاتف Android","harmonyDevice":"جهاز HarmonyOS","openMobile":"فتح نسخة الجوال","dismiss":"حسنًا"},"dialogs":{"wechat":{"title":"افتح الصفحة في متصفحك","text":"يمنع متصفح WeChat المدمج تنزيل ملفات APK. اضغط على «…» في الزاوية العلوية ثم اختر «فتح في المتصفح»، ثم عُد واضغط على زر التنزيل مرة أخرى. يمكنك أيضًا فتح نسخة الجوال من soulmdo أولًا.","action":"فتح نسخة الجوال"},"iosAppStore":{"title":"انتقل إلى App Store","text":"تم التعرّف على جهاز iPhone / iPad. ثبّت تطبيق soulmdo من App Store.","action":"الانتقال إلى App Store"},"iosNoApk":{"title":"لا يستطيع iPhone / iPad تثبيت APK","text":"تم التعرّف على جهاز iOS. لا يسمح iOS بتثبيت ملفات APK الخاصة بـ Android، لذا استخدم نسخة الجوال من soulmdo مؤقتًا؛ وعند طرح نسخة App Store سيظهر رابطها هنا.","action":"فتح نسخة الجوال"},"androidPending":{"title":"حزمة Android قادمة قريبًا","text":"تم التعرّف على {device}. يجري حاليًا تجهيز الحزمة ورفعها؛ أعد تحميل هذه الصفحة بعد قليل ثم اضغط على التنزيل مرة أخرى.","action":"فتح نسخة الجوال"},"mobileUnsupported":{"title":"استخدم هاتف Android للتنزيل","text":"نظام هذا الجهاز لا يدعم حاليًا تثبيت ملفات APK الخاصة بـ Android مباشرة. يمكنك استخدام نسخة الجوال من soulmdo مؤقتًا.","action":"فتح نسخة الجوال"},"desktop":{"title":"افتح هذه الصفحة على هاتف Android","text":"أنت تستخدم متصفح حاسوب. زُر soulmdo.com من هاتف Android لتنزيل APK، أو افتح نسخة الجوال الآن.","action":"فتح نسخة الجوال"}}}</script>
-  <script defer src="/main.js?v=20261224-i18n5"></script>
+  <script defer src="/main.js?v=20261224-route1"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -274,6 +274,8 @@
       </details>
       </span>
     </nav>
+    <a class="route-switch" data-route-switch="mainland" href="https://cf.soulmdo.com/" hidden aria-label="الموقع المُسرَّع للصين القارية"><span class="route-switch-full">الموقع المُسرَّع للصين القارية</span><span class="route-switch-short">الصين</span> <span aria-hidden="true">↗</span></a>
+    <a class="route-switch" data-route-switch="global" href="https://soulmdo.com/" hidden aria-label="الموقع الدولي"><span class="route-switch-full">الموقع الدولي</span><span class="route-switch-short">دولي</span> <span aria-hidden="true">↗</span></a>
     <div class="header-tools">
       <button class="nav-enter" type="button" data-entry>افتح soulmdo.com <span aria-hidden="true">↗</span></button>
     </div>

@@ -301,5 +301,11 @@
     "wechatLabel": "WeChat",
     "wechatId": "wxgsdc",
     "linkLabel": "أضف WeChat wxgsdc"
+  },
+  "routeSwitch": {
+    "mainland": "الموقع المُسرَّع للصين القارية",
+    "global": "الموقع الدولي",
+    "mainlandShort": "الصين",
+    "globalShort": "دولي"
   }
 }

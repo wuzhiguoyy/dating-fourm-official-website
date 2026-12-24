@@ -104,3 +104,11 @@
   .landing-service-card { min-height: 0; padding: 24px; }
   .landing-hub-intro { padding-inline: 20px; }
 }
+@media (max-width: 600px) {
+  .landing-header { gap: 4px; padding-inline: 10px; }
+  .landing-header .brand { gap: 8px; }
+  .landing-header .brand-name { font-size: 18px; }
+}
+@media (max-width: 380px) {
+  .landing-header .brand-name { display: none; }
+}

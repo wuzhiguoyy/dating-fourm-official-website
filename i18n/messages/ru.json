@@ -301,5 +301,11 @@
     "wechatLabel": "WeChat",
     "wechatId": "wxgsdc",
     "linkLabel": "Написать в WeChat wxgsdc"
+  },
+  "routeSwitch": {
+    "mainland": "Ускоренный сайт для материкового Китая",
+    "global": "Международный сайт",
+    "mainlandShort": "Китай",
+    "globalShort": "Мир"
   }
 }
