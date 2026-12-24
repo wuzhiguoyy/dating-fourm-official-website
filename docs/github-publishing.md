@@ -7,7 +7,7 @@ This repository is the public source of `https://soulmdo.com/`. The site content
 **Description**
 
 ```text
-soulmdo.com official website — open-source, seven-language static site for an interest-based dating and friendship app, plus custom social, IM, business and global trade communication software. English-first, zero dependencies.
+soulmdo.com official website — open-source, ten-language static site for an interest-based dating and friendship app, plus custom social, IM, business and global trade communication software. English-first, zero dependencies.
 ```
 
 **Website**
@@ -50,10 +50,10 @@ The code makes the site technically ready to be indexed. Visibility also depends
 ## Content already prepared
 
 - English home page at `/`, with the old `/en/` address redirected to it
-- Chinese at `/zh/`, plus French, Russian, Spanish, Arabic and Japanese home pages
+- Chinese at `/zh/`, plus Traditional Chinese, Korean, French, Russian, Spanish, Arabic and Japanese home pages
 - Five English service pages: `/services/`, custom dating app development, instant messaging app development, business communication software and global trade communication software
 - Unique titles, descriptions, H1 headings, Open Graph tags and social cover
-- Canonical URLs, seven-language hreflang alternates and `x-default`
+- Canonical URLs, ten-language hreflang alternates and `x-default`
 - FAQ content with matching `FAQPage` structured data
 - `Service`, `Organization`, `OfferCatalog`, `BreadcrumbList` and service-hub structured data
-- `sitemap.xml` with 12 canonical pages, plus `robots.txt` and locale manifests
+- `sitemap.xml` with 17 canonical URLs, plus `robots.txt` and locale manifests

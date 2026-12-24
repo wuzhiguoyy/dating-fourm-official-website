@@ -124,10 +124,10 @@ for (const locale of config.locales) {
 
   // The language dropdown intentionally lists every language in its native script.
   const htmlWithoutLanguageMenu = pickerMatch ? html.replace(pickerMatch[0], '') : html;
-  if (locale.code !== 'ja' && locale.code !== 'zh-CN') {
+  if (locale.code !== 'ja' && locale.code !== 'zh-CN' && locale.code !== 'zh-TW') {
     check(!/[\u3400-\u9fff]/u.test(htmlWithoutLanguageMenu), `${where} found leftover CJK characters in the generated page`);
   }
-  if (locale.code !== 'zh-CN') {
+  if (locale.code !== 'zh-CN' && locale.code !== 'zh-TW') {
     for (const phrase of ['开始聊天', '常见问题', '安静的边界', '听见同频', '慢慢靠近']) {
       check(!html.includes(phrase), `${where} found leftover Chinese source phrase: ${phrase}`);
     }

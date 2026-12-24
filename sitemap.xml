@@ -7,6 +7,9 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://soulmdo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://soulmdo.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://soulmdo.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="ko-KP" href="https://soulmdo.com/ko-kp/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://soulmdo.com/fr/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://soulmdo.com/ru/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://soulmdo.com/es/" />
@@ -25,6 +28,60 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://soulmdo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://soulmdo.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://soulmdo.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="ko-KP" href="https://soulmdo.com/ko-kp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://soulmdo.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://soulmdo.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://soulmdo.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://soulmdo.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soulmdo.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soulmdo.com/" />
+  </url>
+  <url>
+    <loc>https://soulmdo.com/zh-tw/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://soulmdo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://soulmdo.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://soulmdo.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="ko-KP" href="https://soulmdo.com/ko-kp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://soulmdo.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://soulmdo.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://soulmdo.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://soulmdo.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soulmdo.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soulmdo.com/" />
+  </url>
+  <url>
+    <loc>https://soulmdo.com/ko/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://soulmdo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://soulmdo.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://soulmdo.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="ko-KP" href="https://soulmdo.com/ko-kp/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://soulmdo.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://soulmdo.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://soulmdo.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://soulmdo.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://soulmdo.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://soulmdo.com/" />
+  </url>
+  <url>
+    <loc>https://soulmdo.com/ko-kp/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://soulmdo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://soulmdo.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://soulmdo.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="ko-KP" href="https://soulmdo.com/ko-kp/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://soulmdo.com/fr/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://soulmdo.com/ru/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://soulmdo.com/es/" />
@@ -39,6 +96,9 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://soulmdo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://soulmdo.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://soulmdo.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="ko-KP" href="https://soulmdo.com/ko-kp/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://soulmdo.com/fr/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://soulmdo.com/ru/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://soulmdo.com/es/" />
@@ -53,6 +113,9 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://soulmdo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://soulmdo.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://soulmdo.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="ko-KP" href="https://soulmdo.com/ko-kp/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://soulmdo.com/fr/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://soulmdo.com/ru/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://soulmdo.com/es/" />
@@ -67,6 +130,9 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://soulmdo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://soulmdo.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://soulmdo.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="ko-KP" href="https://soulmdo.com/ko-kp/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://soulmdo.com/fr/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://soulmdo.com/ru/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://soulmdo.com/es/" />
@@ -81,6 +147,9 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://soulmdo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://soulmdo.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://soulmdo.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="ko-KP" href="https://soulmdo.com/ko-kp/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://soulmdo.com/fr/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://soulmdo.com/ru/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://soulmdo.com/es/" />
@@ -95,6 +164,9 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://soulmdo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://soulmdo.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://soulmdo.com/ko/" />
+    <xhtml:link rel="alternate" hreflang="ko-KP" href="https://soulmdo.com/ko-kp/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://soulmdo.com/fr/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://soulmdo.com/ru/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://soulmdo.com/es/" />

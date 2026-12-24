@@ -1,0 +1,38 @@
+{
+  "name": "soulmdo.com",
+  "short_name": "soulmdo.com",
+  "description": "soulmdo는 글로벌 관심사 기반 데이트 및 우정 앱입니다. 공유된 관심사, 순간, 비공개 채팅 및 음성 통화를 통해 같은 파장의 사람들을 만나세요.",
+  "lang": "ko-KP",
+  "dir": "ltr",
+  "start_url": "/ko-kp/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#f5f0e6",
+  "theme_color": "#173d35",
+  "icons": [
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
