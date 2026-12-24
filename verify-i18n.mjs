@@ -144,7 +144,7 @@ for (const locale of config.locales) {
       check(Boolean(organization), `${where} JSON-LD missing Organization`);
       check(website && website.inLanguage === locale.code && website.url === url, `${where} JSON-LD WebSite is not localized`);
       check(webpage && webpage.inLanguage === locale.code && webpage.url === url && webpage.name === copy.meta.title, `${where} JSON-LD WebPage is not localized`);
-      check(faq && faq.inLanguage === locale.code && Array.isArray(faq.mainEntity) && faq.mainEntity.length === 7, `${where} JSON-LD FAQPage is not localized`);
+      check(faq && faq.inLanguage === locale.code && Array.isArray(faq.mainEntity) && faq.mainEntity.length === copy.faq.items.length, `${where} JSON-LD FAQPage is not localized`);
       if (faq && Array.isArray(faq.mainEntity)) {
         faq.mainEntity.forEach((question, index) => {
           check(question.name === copy.faq.items[index].q, `${where} JSON-LD FAQ question ${index + 1} does not match visible copy`);
@@ -161,12 +161,11 @@ for (const locale of config.locales) {
     }
   }
 
-  check(html.includes('id="services"'), `${where} missing visible software-services section`);
-  copy.services.items.forEach((service, index) => {
-    check(html.includes(service.title), `${where} missing service title ${index + 1}`);
-  });
+  check(!html.includes('id="services"'), `${where} homepage still exposes the software-services section`);
+  check(!html.includes('class="service-card '), `${where} homepage still exposes service cards`);
+  check(html.includes('href="/services/"'), `${where} missing the footer link to the software-services hub`);
   servicePageData.pages.forEach((page) => {
-    check(html.includes(`href="/services/${page.slug}/"`), `${where} homepage is missing its link to ${page.slug}`);
+    check(!html.includes(`href="/services/${page.slug}/"`), `${where} homepage still links to ${page.slug}`);
   });
 
   const manifestFile = path.join(root, locale.path.replace(/^\//, ''), 'site.webmanifest');
