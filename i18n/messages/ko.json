@@ -303,9 +303,9 @@
     "linkLabel": "WeChat wxgsdc 추가"
   },
   "routeSwitch": {
-    "mainland": "중국 본토 고속 사이트",
+    "mainland": "동아시아 고속 사이트",
     "global": "글로벌 사이트",
-    "mainlandShort": "중국",
+    "mainlandShort": "동아시아",
     "globalShort": "글로벌"
   }
 }

@@ -303,9 +303,9 @@
     "linkLabel": "添加微信 wxgsdc"
   },
   "routeSwitch": {
-    "mainland": "中国大陆加速线路",
+    "mainland": "东亚加速线路",
     "global": "国际线路",
-    "mainlandShort": "大陆加速",
+    "mainlandShort": "东亚加速",
     "globalShort": "国际"
   }
 }

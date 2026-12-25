@@ -303,9 +303,9 @@
     "linkLabel": "Ajouter WeChat wxgsdc"
   },
   "routeSwitch": {
-    "mainland": "Site accéléré pour la Chine continentale",
+    "mainland": "Site accéléré pour l'Asie de l'Est",
     "global": "Site international",
-    "mainlandShort": "Chine",
+    "mainlandShort": "Asie de l'Est",
     "globalShort": "Mondial"
   }
 }

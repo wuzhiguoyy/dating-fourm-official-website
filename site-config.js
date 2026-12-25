@@ -1,7 +1,7 @@
 /*
  * 官网两条线路配置：
  *   soulmdo.com      → 国际线路（global）
- *   cf.soulmdo.com   → 中国大陆加速线路（mainland）
+ *   cf.soulmdo.com   → 东亚加速线路（mainland）
  * 当前访问域名由 main.js 判断，并选用对应的产品入口和下载地址。
  * 修改 h5Url 后需同步重新生成对应线路的二维码并更新 qrImage 版本号。
  */

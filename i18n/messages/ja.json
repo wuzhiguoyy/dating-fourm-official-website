@@ -303,9 +303,9 @@
     "linkLabel": "WeChat wxgsdc を追加"
   },
   "routeSwitch": {
-    "mainland": "中国大陸向け高速サイト",
+    "mainland": "東アジア向け高速サイト",
     "global": "国際サイト",
-    "mainlandShort": "中国",
+    "mainlandShort": "東アジア",
     "globalShort": "国際"
   }
 }

@@ -303,9 +303,9 @@
     "linkLabel": "新增微信 wxgsdc"
   },
   "routeSwitch": {
-    "mainland": "中國大陸加速線路",
+    "mainland": "東亞加速線路",
     "global": "國際線路",
-    "mainlandShort": "大陸加速",
+    "mainlandShort": "東亞加速",
     "globalShort": "國際"
   }
 }

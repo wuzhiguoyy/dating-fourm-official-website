@@ -206,7 +206,7 @@ function brand() {
 }
 
 function routeSwitchLinks() {
-  return `<a class="route-switch" data-route-switch="mainland" href="https://cf.soulmdo.com/" hidden aria-label="Mainland China accelerated site"><span class="route-switch-full">Mainland China accelerated site</span><span class="route-switch-short">CN</span> <span aria-hidden="true">↗</span></a><a class="route-switch" data-route-switch="global" href="https://soulmdo.com/" hidden aria-label="Global site"><span class="route-switch-full">Global site</span><span class="route-switch-short">Global</span> <span aria-hidden="true">↗</span></a>`;
+  return `<a class="route-switch" data-route-switch="mainland" href="https://cf.soulmdo.com/" hidden aria-label="East Asia accelerated site"><span class="route-switch-full">East Asia accelerated site</span><span class="route-switch-short">East Asia</span> <span aria-hidden="true">↗</span></a><a class="route-switch" data-route-switch="global" href="https://soulmdo.com/" hidden aria-label="Global site"><span class="route-switch-full">Global site</span><span class="route-switch-short">Global</span> <span aria-hidden="true">↗</span></a>`;
 }
 
 function header() {

@@ -470,7 +470,7 @@ html[lang="ja"] .quiet-poster p { line-height: 1.5; }
   .services-note { text-align: start; }
 }
 
-/* Two regional routes: global (Singapore) and mainland China (Cloudflare). */
+/* Two regional routes: global (Singapore) and East Asia (Cloudflare). */
 .route-switch { display: inline-flex; align-items: center; gap: 5px; flex: none; min-height: 37px; padding: 8px 12px; border: 1px solid rgba(23, 61, 53, .15); border-radius: 999px; background: rgba(255, 253, 247, .52); color: #2d5146; font-family: var(--latin); font-size: 12px; font-weight: 700; line-height: 1; white-space: nowrap; text-decoration: none; transition: border-color .2s, background .2s, color .2s; }
 .route-switch[hidden] { display: none !important; }
 .route-switch:hover { border-color: rgba(23, 61, 53, .35); background: rgba(255, 253, 247, .94); color: var(--forest); }

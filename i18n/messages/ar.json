@@ -303,9 +303,9 @@
     "linkLabel": "أضف WeChat wxgsdc"
   },
   "routeSwitch": {
-    "mainland": "الموقع المُسرَّع للصين القارية",
+    "mainland": "الموقع المُسرَّع لشرق آسيا",
     "global": "الموقع الدولي",
-    "mainlandShort": "الصين",
+    "mainlandShort": "شرق آسيا",
     "globalShort": "دولي"
   }
 }

@@ -303,9 +303,9 @@
     "linkLabel": "Написать в WeChat wxgsdc"
   },
   "routeSwitch": {
-    "mainland": "Ускоренный сайт для материкового Китая",
+    "mainland": "Ускоренный сайт для Восточной Азии",
     "global": "Международный сайт",
-    "mainlandShort": "Китай",
+    "mainlandShort": "Восточная Азия",
     "globalShort": "Мир"
   }
 }
