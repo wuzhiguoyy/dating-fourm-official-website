@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://soulmdo.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/zh/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
@@ -40,7 +40,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/zh-tw/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/ko/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/ko-kp/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/fr/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
@@ -108,7 +108,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/ru/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
@@ -125,7 +125,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/es/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/ar/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
@@ -159,7 +159,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/ja/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/" />
@@ -176,7 +176,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/services/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/services/" />
@@ -184,7 +184,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/services/custom-dating-app-development/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/services/custom-dating-app-development/" />
@@ -192,7 +192,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/services/instant-messaging-app-development/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/services/instant-messaging-app-development/" />
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://soulmdo.com/services/business-communication-software/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/services/business-communication-software/" />
@@ -208,22 +208,10 @@
   </url>
   <url>
     <loc>https://soulmdo.com/services/global-trade-communication-software/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://soulmdo.com/services/global-trade-communication-software/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://soulmdo.com/services/global-trade-communication-software/" />
-  </url>
-  <url>
-    <loc>https://pc.soulmdo.com/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://m.soulmdo.com/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
   </url>
 </urlset>
